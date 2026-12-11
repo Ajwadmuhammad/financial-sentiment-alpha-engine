@@ -1,0 +1,21 @@
+{
+  "fp32": {
+    "windows": 48,
+    "tokens": 23912,
+    "seconds": 88.48,
+    "tokens_per_second": 270.2,
+    "seconds_per_window": 1.843
+  },
+  "int8_dynamic": {
+    "windows": 48,
+    "tokens": 23912,
+    "seconds": 67.88,
+    "tokens_per_second": 352.2,
+    "seconds_per_window": 1.414
+  },
+  "agreement": {
+    "label_agreement": 0.4583333333333333,
+    "mean_abs_prob_diff": 0.23488017916679382,
+    "net_sentiment_corr": 0.7572404060205674
+  }
+}

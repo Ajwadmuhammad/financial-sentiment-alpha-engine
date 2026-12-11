@@ -1,0 +1,50 @@
+# Data Source Decision Log (SRS FR-02, FR-03; §2.6 permitted use; §5.4 no redistribution)
+
+Each candidate is recorded with its licence, provenance, coverage of the 8-ticker universe for 2019–2025, and timestamp quality. **Nothing is adopted without the project owner's and supervisor's approval of the licence terms.** Checks were made 2026-11-26 from public dataset cards and column-only (metadata) reads. No transcript or article text was downloaded during evaluation.
+
+## 1. Earnings-call transcripts (FR-02) — status: BLOCKED pending a licence decision
+
+| Candidate | Declared licence | Provenance (from dataset card) | 2019–2025 coverage (8 tickers) | Timestamp quality | Assessment |
+|---|---|---|---|---|---|
+| `kurry/sp500_earnings_transcripts` (Hugging Face) | MIT (uploader tag) | Has a **Capital IQ company identifier** field, which indicates S&P Capital IQ (a commercial, licensed product). Original source not otherwise stated. | AAPL 26, AMZN 26, JNJ 26, JPM 26, MSFT 26, NVDA 25, TSLA 21, XOM 26. Ends May 2025. | Date + time, timezone unstated. Some values look inconsistent (AAPL 2023-02-02 08:00, while Apple calls are at 17:00 ET). | Best coverage, but **the uploader's MIT tag cannot relicense third-party transcripts**. Use requires the supervisor to confirm that academic use is permitted under the original provider's terms. If adopted: treat call times as **date-only** (next-session rule), never redistribute, and cite. |
+| `zcyeee/sp500-earnings-call-turns` | MIT (uploader tag) | Derived from the same 33,362-call corpus as above, adding speaker turns and CIKs. | Same as above (to May 2025) | Same as above | Same provenance caveat. Adds a useful management/analyst split. |
+| `jlh-ibm/earnings_call` | CC0 (uploader tag) | Thomson Reuters **Eikon** transcripts (dataset card); academic dataset on DataverseNL. | AAPL 14, AMZN 18, MSFT 12, NVDA 16 (2016–**2020** only). No JPM, XOM, JNJ or TSLA. | Date only | Too narrow for 2019–2025, and the underlying source is also commercial. |
+| Commercial (Capital IQ, FactSet, Seeking Alpha Pro) | Paid licence | — | Full | Precise | Outside zero-budget scope unless the university provides access. |
+
+**Interim labelled proxy (implemented):** EX-99.1 press releases attached to 8-K **Item 2.02** filings are stored in `silver_sec_documents.parquet` with `section = "earnings_press_release"`. They are **earnings releases, not transcripts**, and are reported separately from FR-02.
+
+**Decision required (owner/supervisor):** (a) approve the academic use of `kurry/sp500_earnings_transcripts` / `zcyeee/...` with the caveats above; (b) obtain licensed access through the university; or (c) leave FR-02 unmet and report it.
+
+## 2. Historical news (FR-03)
+
+| Candidate | Licence | Coverage for universe | Timestamp quality | Status |
+|---|---|---|---|---|
+| `ashraq/financial-news` (Hugging Face; already in use) | No licence tag (Benzinga-sourced headlines) | **Archive ends 2020-06-04.** Since 2019: JPM 2,374, AAPL 32, XOM 5; **MSFT, NVDA, AMZN, JNJ, TSLA: 0** | Date only (handled by the date-only rule) | In use (full pull, 2019+). The pre-4R pull kept only 50 rows per ticker. |
+| `Zihan1004/FNSPID`: `Stock_news/All_external.csv` | **CC BY-NC 4.0** (README); non-commercial research permitted with attribution | **Measured 2026-11-27 (full scan, 13,057,514 rows):** the file covers **1999 → 2020-06** only (it does *not* reach 2023). Universe rows in the window: AAPL 473, AMZN 278, JNJ 663, JPM 2,384, NVDA 817, TSLA 1,875, XOM 488, **MSFT 0**. JPM rows duplicate the Ashraq archive (shared Benzinga origin). | **~99% are `00:00:00 UTC` placeholders, so they are date-only** (handled by the date-only PIT rule). No article bodies for universe rows. | **Adopted** (owner approved the download 2026-11-27). SHA-256 verified against the Hugging Face LFS object. Extracted to Bronze by `scripts/extract_fnspid.py`. Cite Dong, Fan & Peng (2024), arXiv:2402.06698. Do not redistribute. |
+| `Zihan1004/FNSPID`: `nasdaq_exteral_data.csv` | CC BY-NC 4.0 | **Downloaded in full 2026-11-28** (23,232,979,597 bytes after ~20 resumed attempts; SHA-256 `1a7a3eb8…a5c4da` matches the Hugging Face LFS object). Full scan: 15,549,299 rows; **132,391 universe rows in 2019-01..2023-12** (+70 AMD rows dated 2024). Uneven by ticker: complete 2019–2023 for BA, CMCSA, DIS, GE, INTC, MU, NVDA, ORCL, T, V, WFC, WMT, XOM, AMD; partial for AAPL (no 2019, 2021), AMZN (2020, 2023), C (no 2021), MSFT (2022–2023 only), TSLA (no 2021); **nothing after 2020** for AVGO (7 rows in 2023), BAC, BRK-B, CSCO, GOOGL, HD, JNJ, JPM, META, NFLX, PFE. Per-ticker counts in `logs/extract_fnspid_nasdaq_20261128.log` and the Bronze source summary. | 99.6% of universe rows are `00:00 UTC` placeholders, so the file is extracted with `--date-only`: each row is treated as a date-only stamp and maps to the next session (no look-ahead). The raw value is kept in `publication_raw`. | **Adopted 2026-11-28.** Extracted by `scripts/extract_fnspid.py --date-only`; article text kept once in `article_text`; headlines feed Gold (FR-03). Cite Dong, Fan & Peng (2024). Do not redistribute. |
+| Yahoo Finance RSS (in use) | Feed terms | About 20 most recent items per ticker (2026 only) | Second precision | In use, for the extended period only. |
+
+**Current residual gap (2026-11-28):** with FNSPID NASDAQ (to 2023-12) and Finnhub (from 2025-12-03), news is missing for **2024-01 → 2025-11 for every ticker** (no free historical source identified), and for 2021–2023 for the 11 tickers listed above. The gap is documented, not filled.
+
+### 2b. Universe expansion to 30 stocks (2026-11-27)
+* `All_external.csv` (already downloaded and checksum-verified) was re-scanned for the 30 tickers, matching 2019 symbols (FB→META, BRK.B→BRK-B). Universe rows in the window: see `bronze/financial_news/_source_summaries/`. **MSFT and GE have 0 rows**; BA, T, WMT and V have very few.
+* The Ashraq archive could not be re-queried for the 22 new tickers (the Hugging Face host timed out). For our tickers its Benzinga headlines were already essentially duplicated by FNSPID (`All_external`), so the impact is small.
+
+### 2d. Finnhub company news (2026-11-28): adopted
+* **Source:** Finnhub.io `company-news` endpoint, free tier (owner registered a key on 2026-11-28; stored as `FINNHUB_API_KEY` in `.env`, never written to Bronze, logs or manifests).
+* **Licence:** Finnhub terms of service; headlines and links are used for non-commercial academic research and are not redistributed. The publisher (Yahoo, Benzinga, CNBC, SeekingAlpha, ...) is kept per item.
+* **Coverage measured 2026-11-28:** history starts **2025-12-03** (about one year; older windows return nothing). AAPL 16,648 items, GE 2,343. Each response is capped at about 250 items, so `ingestion/finnhub_news.py` splits any window returning >= 200 items until it is under the cap; a single day still at the cap is listed as `possibly_truncated_days`.
+* **Backfill result (2026-11-28, 4,410 API calls, 0 failed requests after retries):** 311,106 items for all 30 stocks, each from 2025-12-03 to 2026-11-27/28 (per-ticker counts in `reports/tables/finnhub_backfill.json`). Largest: NVDA 51,719, GOOGL 25,271, MSFT 22,752, AMZN 22,510; smallest BRK-B 1,771.
+* **Known truncation (disclosed, not filled):** the API cannot be queried for less than one day, so a day with more than ~250 items returns only ~250. This affects **NVDA on 81 days** (mostly Feb–Nov 2026) and 1–3 days each for AMZN, GOOGL, INTC, META, MSFT and MU. Signals average sentiment per event window, so the effect is a smaller sample on those days, not a bias in direction; headline-count measures for NVDA are understated.
+* **Timestamps:** UNIX seconds, so second precision; the 09:30 ET point-in-time rule applies as for RSS.
+* **Relevance:** Finnhub's per-symbol feed includes market round-ups. FR-08 link validation keeps only headlines that name the company (AAPL 38%, GE 47% validated).
+* **Dedup:** Yahoo items also appear in the RSS feed; Silver's ticker + ET day + normalised-headline key removes the copies.
+* **Effect on the gap:** news now covers 2019-01..2020-06 (archives) and 2025-12..today (Finnhub + RSS). **2020-07 -> 2025-11 remains without free news** until the FNSPID NASDAQ file (to 2023-12) finishes downloading; 2024-01 -> 2025-11 has no free source.
+* **Publisher summaries (added 2026-11-28, owner decision):** 304,761 of 311,106 items carry a 1–2 sentence summary (median 142 characters). Summaries of validated headlines are scored as a separate `news_summary` unit (FinBERT + LM), in their own source group and signal family. They are excluded from every pre-declared family (`combined`, `news`, `finbert`, `lm`, `uncertainty`), so the primary strategy is unchanged; results are reported as an exploratory headline-vs-summary comparison (report section 4b). Full article text was not fetched: the publishers' sites (Yahoo, Benzinga, CNBC, SeekingAlpha) do not license automated scraping.
+* **Research splits:** Finnhub news falls in the 2026 holdout (from 2026-01-01) and, for 2025-12, in the out-of-sample split. The pre-registered strategy, signals and costs are unchanged; only the data available to them grows.
+
+## 2c. Financial PhraseBank (FR-14)
+`takala/financial_phrasebank` (CC BY-NC-SA 3.0). The published LFS SHA-256 of `FinancialPhraseBank-v1.0.zip` is `0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6` (681,890 bytes). The Hugging Face CDN was unreachable, so the ZIP was retrieved from a public GitHub mirror into a quarantine folder. It was **accepted only after its SHA-256 and size matched the official object exactly** (byte-identical). Stored in `bronze/benchmarks/financial_phrasebank/` with `PROVENANCE.json`. **Disclosure:** ProsusAI/finbert was trained on this dataset, so FinBERT scores on it are in-sample.
+
+## 3. Factors (FR-05) — adopted
+Kenneth R. French Data Library: daily FF3 + momentum, freely provided for research. Bronze ZIP snapshots are preserved. Silver covers 2019-01-02 → 2026-09-30 (the library lags by about two months).

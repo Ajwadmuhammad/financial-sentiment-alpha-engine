@@ -1,0 +1,11 @@
+{
+  "vectorbt_version": "0.28.5",
+  "numpy_version": "2.4.6",
+  "days_compared": 1989,
+  "daily_return_correlation": 0.9999999999999962,
+  "mean_abs_daily_diff": 1.8280309899199462e-11,
+  "max_abs_daily_diff": 1.3050641026191023e-08,
+  "cumulative_return_pandas": -0.18400863844723248,
+  "cumulative_return_vectorbt": -0.1840086309182618,
+  "note": "Same target weights, fees and close prices; borrow fees excluded from both. Small differences come from VectorBT sizing on post-fee portfolio value and integer-free fractional sizing details."
+}

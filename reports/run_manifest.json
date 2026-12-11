@@ -1,0 +1,92 @@
+{
+  "generated_utc": "2026-12-01T10:49:01Z",
+  "python": "3.13.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.4.2",
+    "pyarrow": "21.0.0",
+    "duckdb": "2.0.1",
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "statsmodels": "0.14.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8",
+    "yfinance": "1.3.0",
+    "pydantic": "2.12.5",
+    "beautifulsoup4": "4.14.3",
+    "lxml": "6.0.4",
+    "sentence-transformers": "6.2.0",
+    "scikit-learn": "1.7.2"
+  },
+  "config_sha256": "e2c8941a60a064e756a51b789fc5cfd963b2d9185573a0cce0302da173499fa6",
+  "universe_sha256": "35e38183d2e81237c693c865d85a7c91f5ddb0431c77958bf6cc0431f5ccae92",
+  "seed": 42,
+  "data_files": [
+    {
+      "path": "silver\\silver_factors_daily.parquet",
+      "sha256": "1b8369991d0da17965e630aba15eb6da73bb9156417ed1953490a32c7f19f8df",
+      "bytes": 51905
+    },
+    {
+      "path": "silver\\silver_financial_news.parquet",
+      "sha256": "a4cfb6d4692dc9612145549f37e725c5ef865a986c15f59e6982aebd4f6d3e2f",
+      "bytes": 391289691
+    },
+    {
+      "path": "silver\\silver_market_prices.parquet",
+      "sha256": "b26086de7136ee1c272b0c2d4242bfe94d54c18aec195d6c3ef8e1a5b2272675",
+      "bytes": 10617731
+    },
+    {
+      "path": "silver\\silver_sec_documents.parquet",
+      "sha256": "0e20cf2d707332e9e0da922d77b2081f347aa131664fbea8359cbf5343cc23df",
+      "bytes": 163526664
+    },
+    {
+      "path": "silver\\silver_sec_filings.parquet",
+      "sha256": "d1ed0cf83645e6c5c8adcd9b96b2b52fed009f53dda10fb6e03f3447acd8c83a",
+      "bytes": 607856
+    },
+    {
+      "path": "silver\\silver_sec_section_coverage.parquet",
+      "sha256": "e8b86dc7e02f35629bb2564c930522260582edf9fb3618fa4ce61857fb782945",
+      "bytes": 124697
+    },
+    {
+      "path": "gold\\sentiment\\gold_financial_sentiment.parquet",
+      "sha256": "1cea9e42ec249d29c8efb2e49fa8decf0daa8cae518da8075e910a661e6b3cdb",
+      "bytes": 69578
+    },
+    {
+      "path": "gold\\sentiment\\gold_sentiment_v2.parquet",
+      "sha256": "4aca7997c5c44d5aa76e671f250319c462932c61a4bc9368fed4fe6ae91bef27",
+      "bytes": 42062211
+    },
+    {
+      "path": "gold\\signals\\events_v2.parquet",
+      "sha256": "63976ee4b2bdc4bc2a53fc1a1d8980483021b2fcf15b6a1462a91d8734de9ee4",
+      "bytes": 63754129
+    },
+    {
+      "path": "gold\\signals\\forward_returns_v2.parquet",
+      "sha256": "bd4f25de731416af3332d485c561a949e730b2e88f3933df05ee2aeb63770e21",
+      "bytes": 6590953
+    },
+    {
+      "path": "gold\\signals\\panel_signals_v2.parquet",
+      "sha256": "e841a768cb54ec5128a28e7fd218415a008bc998742da3b5e3f0946840f7afd6",
+      "bytes": 2303777
+    },
+    {
+      "path": "gold\\backtest\\daily_returns_v2.parquet",
+      "sha256": "103827b9774877cc6ba1cd01e2ecda424ccc3e92c6db7047995477d61f735796",
+      "bytes": 1636687
+    },
+    {
+      "path": "gold\\backtest\\primary_target_weights_v2.parquet",
+      "sha256": "694e114258c770e06702be1edddff91c59479d104ba092a98ecda9058c304973",
+      "bytes": 10429
+    }
+  ]
+}

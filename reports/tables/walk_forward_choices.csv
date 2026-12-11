@@ -1,0 +1,8 @@
+test_period,train_window,chosen_spec,train_net_sharpe,n_eligible_specs,eligible_specs
+2020,2019-01-01..2019-12-31,news_h10,-0.5058722482273424,9,"combined_h1,combined_h10,combined_h5,news_h1,news_h10,news_h5,sec_h1,sec_h10,sec_h5"
+2021,2019-01-01..2020-12-31,news_h1,0.9207047670659028,9,"combined_h1,combined_h10,combined_h5,news_h1,news_h10,news_h5,sec_h1,sec_h10,sec_h5"
+2022,2019-01-01..2021-12-31,news_h10,-0.0216286885275103,9,"combined_h1,combined_h10,combined_h5,news_h1,news_h10,news_h5,sec_h1,sec_h10,sec_h5"
+2023,2019-01-01..2022-12-31,news_h10,0.07110753675795073,9,"combined_h1,combined_h10,combined_h5,news_h1,news_h10,news_h5,sec_h1,sec_h10,sec_h5"
+2024,2019-01-01..2023-12-31,news_h10,0.07193325684766055,9,"combined_h1,combined_h10,combined_h5,news_h1,news_h10,news_h5,sec_h1,sec_h10,sec_h5"
+2025,2019-01-01..2024-12-31,combined_h10,-0.04494150206261212,6,"combined_h1,combined_h10,combined_h5,sec_h1,sec_h10,sec_h5"
+holdout,2019-01-01..2025-12-31,combined_h10,-0.2342907314777685,6,"combined_h1,combined_h10,combined_h5,sec_h1,sec_h10,sec_h5"

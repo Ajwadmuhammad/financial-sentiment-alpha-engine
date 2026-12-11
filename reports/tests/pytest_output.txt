@@ -1,0 +1,35 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-8.4.2, pluggy-1.5.0
+rootdir: D:\FinancialSentimentProject
+configfile: pyproject.toml
+plugins: anyio-4.12.1, cov-7.1.0
+collected 187 items
+
+tests\dashboard\test_dashboard_final_branches.py .....                   [  2%]
+tests\dashboard\test_dashboard_pages.py .........                        [  7%]
+tests\unit\test_analysis_repro.py .....                                  [ 10%]
+tests\unit\test_bronze_io_and_http.py ........                           [ 14%]
+tests\unit\test_config.py ....                                           [ 16%]
+tests\unit\test_daily_update.py ....                                     [ 18%]
+tests\unit\test_finnhub_news.py .....                                    [ 21%]
+tests\unit\test_gold_v2_builder.py .....                                 [ 24%]
+tests\unit\test_gold_v2_eval.py .........                                [ 28%]
+tests\unit\test_ingestion.py ......                                      [ 32%]
+tests\unit\test_news_summary.py ....                                     [ 34%]
+tests\unit\test_outputs_integrity.py .....                               [ 36%]
+tests\unit\test_phase4r_pipeline.py .........                            [ 41%]
+tests\unit\test_pit_precision.py .....................                   [ 52%]
+tests\unit\test_reporting.py ...                                         [ 54%]
+tests\unit\test_sec_ex13.py ....                                         [ 56%]
+tests\unit\test_sentiment.py ........................                    [ 69%]
+tests\unit\test_signals_backtest.py ...............                      [ 77%]
+tests\unit\test_silver_engineering.py ............                       [ 83%]
+tests\unit\test_stage_b.py ............................                  [ 98%]
+tests\unit\test_storage_foundation.py ..                                 [100%]
+
+-- generated xml file: D:\FinancialSentimentProject\reports\tests\junit.xml ---
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.9-final-0 _______________
+
+Coverage JSON written to file reports/tests/coverage.json
+======================= 187 passed in 367.59s (0:06:07) =======================

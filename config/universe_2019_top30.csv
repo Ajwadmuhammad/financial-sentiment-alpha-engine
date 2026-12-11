@@ -1,0 +1,31 @@
+ticker,ticker_2019,company_name,cik,sector,dev_subset,sp500_member_2019_01_01,dollar_volume_2018,selection_reason,aliases
+AAPL,AAPL,Apple Inc.,0000320193,Technology,True,True,6368319332.095435,development subset (approved decision),apple|aapl|iphone|ipad|macbook|app store|tim cook
+MSFT,MSFT,Microsoft Corporation,0000789019,Technology,True,True,3180093072.265613,development subset (approved decision),microsoft|msft|azure|satya nadella|xbox|windows 11|windows 10
+NVDA,NVDA,NVIDIA Corporation,0001045810,Technology,True,True,3080091515.1867466,development subset (approved decision),nvidia|nvda|jensen huang|geforce
+JPM,JPM,JPMorgan Chase & Co.,0000019617,Financial Services,True,True,1668404951.9490094,development subset (approved decision),jpmorgan|jp morgan|j.p. morgan|jpm|jamie dimon
+AMZN,AMZN,"Amazon.com, Inc.",0001018724,Consumer Cyclical,True,True,9181178980.7328,development subset (approved decision),amazon|amzn|aws|andy jassy|whole foods
+XOM,XOM,Exxon Mobil Corporation,0000034088;0002115436,Energy,True,True,1080315628.0394475,development subset (approved decision),exxon|exxonmobil|exxon mobil|xom
+JNJ,JNJ,Johnson & Johnson,0000200406,Healthcare,True,True,1020773513.8276088,development subset (approved decision),johnson & johnson|johnson and johnson|j&j|jnj|janssen
+TSLA,TSLA,"Tesla, Inc.",0001318605,Consumer Cyclical,True,False,2714842666.562749,development subset (approved decision),tesla|tsla|cybertruck
+META,FB,"Meta Platforms, Inc.",0001326801,Communication Services,False,True,4663388730.369915,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,facebook|meta platforms|instagram|whatsapp|zuckerberg|fb
+NFLX,NFLX,"Netflix, Inc.",0001065280,Communication Services,False,True,3670116558.426906,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,netflix|nflx
+GOOGL,GOOGL,Alphabet Inc.,0001652044,Communication Services,False,True,2281839289.0432897,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,alphabet|google|googl|goog|youtube|sundar pichai
+MU,MU,"Micron Technology, Inc.",0000723125,Technology,False,True,2121447989.079294,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,micron|mu
+BAC,BAC,Bank of America Corporation,0000070858,Financial Services,False,True,2002166318.3170044,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,bank of america|bofa|bac
+AMD,AMD,"Advanced Micro Devices, Inc.",0000002488,Technology,False,True,1642481242.717803,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,advanced micro devices|amd|lisa su|ryzen|radeon
+BA,BA,The Boeing Company,0000012927,Industrials,False,True,1529818224.0584538,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,boeing|737 max
+INTC,INTC,Intel Corporation,0000050863,Technology,False,True,1432870451.1266549,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,intel|intc
+C,C,Citigroup Inc.,0000831001,Financial Services,False,True,1197397905.90525,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,citigroup|citibank|citi
+T,T,AT&T Inc.,0000732717,Communication Services,False,True,1196082942.842178,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,at&t|at & t
+WFC,WFC,Wells Fargo & Company,0000072971,Financial Services,False,True,1181431193.018668,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,wells fargo|wfc
+V,V,Visa Inc.,0001403161,Financial Services,False,True,1133778116.8931816,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,visa inc|visa (v)|visa's|visa and mastercard|mastercard and visa
+GE,GE,GE Aerospace,0000040545,Industrials,False,True,1111663870.05885,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,general electric|ge aerospace|ge healthcare|ge vernova|ge
+CSCO,CSCO,"Cisco Systems, Inc.",0000858877,Technology,False,True,1087739568.4027717,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,cisco|csco
+AVGO,AVGO,Broadcom Inc.,0001730168,Technology,False,True,991149180.7270126,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,broadcom|avgo
+HD,HD,"The Home Depot, Inc.",0000354950,Consumer Cyclical,False,True,932074556.8265148,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,home depot
+BRK-B,BRK.B,Berkshire Hathaway Inc.,0001067983,Financial Services,False,True,919702438.3473978,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,berkshire hathaway|berkshire|warren buffett
+PFE,PFE,Pfizer Inc.,0000078003,Healthcare,False,True,886593072.5319843,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,pfizer|pfe
+CMCSA,CMCSA,Comcast Corporation,0001166691,Communication Services,False,True,885239310.1093706,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,comcast|cmcsa|nbcuniversal|xfinity
+ORCL,ORCL,Oracle Corporation,0001341439,Technology,False,True,876347316.7720901,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,oracle|orcl
+WMT,WMT,Walmart Inc.,0000104169,Consumer Defensive,False,True,874890908.5512922,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,walmart|wal-mart|wmt
+DIS,DIS,The Walt Disney Company,0001744489;0001001039,Communication Services,False,True,870552098.0407046,top-22 2018 mean daily dollar volume among 2019-01-01 constituents,disney|walt disney|espn|disney+

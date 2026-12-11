@@ -1,0 +1,343 @@
+{
+  "tickers": {
+    "AAPL": {
+      "records": 16648,
+      "calls": 263,
+      "file": "AAPL_finnhub_news.20261128T060033Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "GE": {
+      "records": 2343,
+      "calls": 37,
+      "file": "GE_finnhub_news.20261128T060116Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "MSFT": {
+      "records": 22752,
+      "calls": 351,
+      "file": "MSFT_finnhub_news.20261128T060809Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": [
+        "2026-07-30"
+      ]
+    },
+    "NVDA": {
+      "records": 51719,
+      "calls": 627,
+      "file": "NVDA_finnhub_news.20261128T062210Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": [
+        "2026-02-25",
+        "2026-02-26",
+        "2026-02-27",
+        "2026-03-05",
+        "2026-03-10",
+        "2026-03-16",
+        "2026-03-17",
+        "2026-03-18",
+        "2026-03-19",
+        "2026-03-24",
+        "2026-03-25",
+        "2026-03-26",
+        "2026-03-31",
+        "2026-04-01",
+        "2026-05-06",
+        "2026-05-07",
+        "2026-05-08",
+        "2026-05-13",
+        "2026-05-14",
+        "2026-05-15",
+        "2026-05-18",
+        "2026-05-20",
+        "2026-05-21",
+        "2026-05-26",
+        "2026-05-28",
+        "2026-06-01",
+        "2026-06-02",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-05",
+        "2026-06-08",
+        "2026-06-09",
+        "2026-06-10",
+        "2026-06-22",
+        "2026-06-23",
+        "2026-06-24",
+        "2026-06-25",
+        "2026-06-26",
+        "2026-06-30",
+        "2026-07-01",
+        "2026-07-02",
+        "2026-07-06",
+        "2026-07-07",
+        "2026-07-08",
+        "2026-07-09",
+        "2026-07-13",
+        "2026-07-14",
+        "2026-07-16",
+        "2026-07-21",
+        "2026-07-24",
+        "2026-07-27",
+        "2026-07-28",
+        "2026-07-29",
+        "2026-08-04",
+        "2026-09-03",
+        "2026-09-10",
+        "2026-09-23",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-15",
+        "2026-10-21",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25"
+      ]
+    },
+    "JPM": {
+      "records": 7756,
+      "calls": 115,
+      "file": "JPM_finnhub_news.20261128T062423Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "AMZN": {
+      "records": 22510,
+      "calls": 371,
+      "file": "AMZN_finnhub_news.20261128T063225Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": [
+        "2026-02-06",
+        "2026-07-31"
+      ]
+    },
+    "XOM": {
+      "records": 4702,
+      "calls": 73,
+      "file": "XOM_finnhub_news.20261128T063444Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "JNJ": {
+      "records": 3945,
+      "calls": 57,
+      "file": "JNJ_finnhub_news.20261128T063558Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "TSLA": {
+      "records": 16655,
+      "calls": 269,
+      "file": "TSLA_finnhub_news.20261128T064330Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "META": {
+      "records": 19847,
+      "calls": 322,
+      "file": "META_finnhub_news.20261128T065244Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": [
+        "2026-04-30"
+      ]
+    },
+    "NFLX": {
+      "records": 5549,
+      "calls": 95,
+      "file": "NFLX_finnhub_news.20261128T065459Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "GOOGL": {
+      "records": 25271,
+      "calls": 402,
+      "file": "GOOGL_finnhub_news.20261128T070718Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": [
+        "2026-04-30",
+        "2026-07-23",
+        "2026-10-29"
+      ]
+    },
+    "MU": {
+      "records": 14003,
+      "calls": 219,
+      "file": "MU_finnhub_news.20261128T071142Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": [
+        "2026-06-25"
+      ]
+    },
+    "BAC": {
+      "records": 5037,
+      "calls": 73,
+      "file": "BAC_finnhub_news.20261128T071302Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "AMD": {
+      "records": 12443,
+      "calls": 199,
+      "file": "AMD_finnhub_news.20261128T071655Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "BA": {
+      "records": 4629,
+      "calls": 65,
+      "file": "BA_finnhub_news.20261128T071810Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "INTC": {
+      "records": 18988,
+      "calls": 295,
+      "file": "INTC_finnhub_news.20261128T072408Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": [
+        "2026-04-24"
+      ]
+    },
+    "C": {
+      "records": 3832,
+      "calls": 63,
+      "file": "C_finnhub_news.20261128T072531Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "T": {
+      "records": 3368,
+      "calls": 51,
+      "file": "T_finnhub_news.20261128T072648Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "WFC": {
+      "records": 2567,
+      "calls": 43,
+      "file": "WFC_finnhub_news.20261128T072748Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "V": {
+      "records": 4161,
+      "calls": 59,
+      "file": "V_finnhub_news.20261128T072856Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "CSCO": {
+      "records": 3589,
+      "calls": 57,
+      "file": "CSCO_finnhub_news.20261128T073004Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "AVGO": {
+      "records": 9917,
+      "calls": 157,
+      "file": "AVGO_finnhub_news.20261128T073311Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "HD": {
+      "records": 2438,
+      "calls": 39,
+      "file": "HD_finnhub_news.20261128T073359Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "BRK-B": {
+      "records": 1771,
+      "calls": 23,
+      "file": "BRK-B_finnhub_news.20261128T073425Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "PFE": {
+      "records": 3423,
+      "calls": 51,
+      "file": "PFE_finnhub_news.20261128T073526Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "CMCSA": {
+      "records": 2111,
+      "calls": 33,
+      "file": "CMCSA_finnhub_news.20261128T073602Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "ORCL": {
+      "records": 9480,
+      "calls": 153,
+      "file": "ORCL_finnhub_news.20261128T073857Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    },
+    "WMT": {
+      "records": 6220,
+      "calls": 93,
+      "file": "WMT_finnhub_news.20261128T074046Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-28",
+      "possibly_truncated_days": []
+    },
+    "DIS": {
+      "records": 3432,
+      "calls": 55,
+      "file": "DIS_finnhub_news.20261128T074151Z.json",
+      "first": "2025-12-03",
+      "last": "2026-11-27",
+      "possibly_truncated_days": []
+    }
+  },
+  "updated_utc": "2026-11-28T07:41:51Z",
+  "total_records": 311106
+}

@@ -1,0 +1,9 @@
+# Dashboard dependencies (all already present in the verified Anaconda environment; nothing new to install).
+# Versions verified 2026-11-27.
+streamlit>=1.40        # verified 1.51.0 (st.navigation / st.Page)
+plotly>=5.20           # verified 6.3.0
+duckdb>=1.0            # verified 2.0.1
+pandas>=2.0            # verified 2.3.3
+pyarrow>=15            # verified 21.0.0
+pydantic>=2.0          # project config loader
+pyyaml>=6.0

@@ -1,0 +1,27 @@
+# Dashboard theme (light, report-style). Used when launching `streamlit run dashboard/app.py` from the project root.
+[theme]
+base = "light"
+primaryColor = "#1F4E8C"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#101828"
+borderColor = "#E4E7EC"
+linkColor = "#1F4E8C"
+font = "sans-serif"
+baseRadius = "6px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7F9"
+
+[client]
+toolbarMode = "minimal"   # hides the Deploy button and developer menu
+
+[server]
+headless = true
+address = "localhost"   # local only: do not expose research data on the network
+runOnSave = false
+
+[browser]
+gatherUsageStats = false

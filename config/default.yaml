@@ -1,0 +1,85 @@
+environment: development
+
+storage:
+  # Overridden by the DATA_ROOT environment variable when set.
+  data_root: "D:\\FinancialSentimentData"
+  bronze_dir: "bronze"
+  silver_dir: "silver"
+  gold_dir: "gold"
+  cache_dir: "cache"
+  logs_dir: "logs"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+  file_logging: true
+
+hardware:
+  device: "cpu"
+  max_worker_threads: 2
+  batch_size: 8
+  quantization_enabled: false
+
+universe:
+  # "evaluation" = 30-stock universe (decision U-1) from config/universe_2019_top30.csv, built by
+  # scripts/build_universe.py from S&P 500 membership on 2019-01-01 (rule fixed 2026-11-27, before
+  # any results). "development" = the 8-stock subset [AAPL, MSFT, NVDA, JPM, AMZN, XOM, JNJ, TSLA].
+  mode: "evaluation"
+  universe_file: "config/universe_2019_top30.csv"
+  benchmark: "SPY"
+  research_period:          # SRS §2.6 historical study period
+    start_date: "2019-01-01"
+    end_date: "2025-12-31"
+  extended_period:          # collected separately; never used in-sample
+    start_date: "2026-01-01"
+    # "rolling" = up to today (New York date): daily monitoring mode (scripts/daily_update.py), enabled
+    # 2026-11-28 at the owner's request. Data after the pre-registered holdout end (evaluation.final_holdout,
+    # fixed at 2026-11-21) is monitoring data and is never part of any evaluation split.
+    end_date: "rolling"
+
+# Pre-registered evaluation design (SRS FR-23, decision U-5).
+# Registered 2026-11-26, BEFORE any signal or backtest result was produced. Do not edit after results exist.
+evaluation:
+  seed: 42
+  registered_on: "2026-11-26"
+  in_sample:      {start_date: "2019-01-01", end_date: "2022-12-31"}
+  out_of_sample:  {start_date: "2023-01-01", end_date: "2025-12-31"}
+  final_holdout:  {start_date: "2026-01-01", end_date: "2026-11-21"}
+  walk_forward_scheme: "expanding_yearly"
+  horizons_trading_days: [1, 3, 5, 10]
+
+sec:
+  forms: ["10-K", "10-Q", "8-K"]
+  rate_limit_rps: 6          # SEC limit is 10 req/s; stay well below
+  # user_agent comes from the SEC_USER_AGENT environment variable (decision U-7)
+
+data_sources:
+  news:
+    lookback_days: 365
+  reddit:
+    subreddits: ["wallstreetbets", "stocks", "investing"]
+  market_prices:
+    interval: "1d"
+    adjust_prices: true
+
+# Pre-declared signal construction (Phase 5). Fixed 2026-11-27 BEFORE any signal result; not tuned.
+signals:
+  zscore_min_history: 30
+  half_life_trading_days: 5
+  max_age_trading_days: 21
+  estimation_window: [-250, -11]
+  min_estimation_obs: 120
+  min_names_cross_section: 6
+
+# Pre-declared backtest design (Phase 6). Primary specification fixed BEFORE any backtest result.
+backtest:
+  primary_signal: "combined"
+  primary_holding_days: 5
+  quantile: 0.3333333333
+  gross_exposure: 1.0
+  commission_bps: 1.0
+  slippage_bps: 5.0
+  borrow_bps_per_year: 50.0
+  cost_sensitivity_bps: [0.0, 6.0, 15.0, 30.0]
+  walk_forward_grid_signals: ["combined", "news", "sec"]
+  walk_forward_grid_holding: [1, 5, 10]

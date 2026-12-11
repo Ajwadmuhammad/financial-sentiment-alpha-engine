@@ -1,0 +1,357 @@
+{
+  "manifest": {
+    "file": "gold_sentiment_v2.parquet",
+    "sha256": "4aca7997c5c44d5aa76e671f250319c462932c61a4bc9368fed4fe6ae91bef27",
+    "rows": 222258,
+    "units_total": 222258,
+    "complete": true,
+    "stats": {
+      "cached": 199805,
+      "scored": 1114,
+      "remaining": 0
+    },
+    "scorer_version": "gold_v2-1.0",
+    "model": "ProsusAI/finbert",
+    "model_revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+    "model_precision": "fp32",
+    "by_unit_type": {
+      "earnings_press_release": 1006,
+      "full_text": 967,
+      "full_text_8k": 2915,
+      "headline": 127606,
+      "mdna": 927,
+      "news_summary": 88299,
+      "risk_factors": 538
+    },
+    "built_at_utc": "2026-12-01T10:44:06Z"
+  },
+  "checksum_matches_manifest": true,
+  "sidecar_matches": true,
+  "eligible_units": 222258,
+  "gold_rows": 222258,
+  "duplicate_rows": 0,
+  "eligible_missing_from_gold": 0,
+  "gold_rows_not_in_eligible": 0,
+  "unique_texts_scored": 200919,
+  "exclusions": {
+    "sec_form_not_10k_10q_8k": 0,
+    "sec_outside_research_periods": 0,
+    "sec_empty_text": 0,
+    "news_link_status": {
+      "unrelated": 288443,
+      "validated": 127606,
+      "ambiguous": 26745
+    },
+    "news_validated_outside_periods": 0,
+    "news_validated_no_actionable_date": 0
+  },
+  "finbert_expected": 217838,
+  "finbert_scored": 217838,
+  "finbert_failed": 0,
+  "lm_tone_nan_no_polarity_words": 132038,
+  "lm_tone_nan_by_unit_type": {
+    "earnings_press_release": 2,
+    "headline": 88589,
+    "news_summary": 43447
+  },
+  "finbert_prob_sum_max_abs_err": 1.4435499906539917e-07,
+  "text_hash_consistency_sample_ok": true,
+  "by_ticker_unit_type": {
+    "AAPL": {
+      "earnings_press_release": 33,
+      "full_text": 32,
+      "full_text_8k": 60,
+      "headline": 8393,
+      "mdna": 32,
+      "news_summary": 6147,
+      "risk_factors": 19
+    },
+    "MSFT": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 72,
+      "headline": 7003,
+      "mdna": 32,
+      "news_summary": 5252,
+      "risk_factors": 32
+    },
+    "NVDA": {
+      "earnings_press_release": 33,
+      "full_text": 31,
+      "full_text_8k": 75,
+      "headline": 13691,
+      "mdna": 31,
+      "news_summary": 10808,
+      "risk_factors": 30
+    },
+    "JPM": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 218,
+      "headline": 3396,
+      "mdna": 32,
+      "news_summary": 2981,
+      "risk_factors": 20
+    },
+    "AMZN": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 72,
+      "headline": 7529,
+      "mdna": 32,
+      "news_summary": 6138,
+      "risk_factors": 32
+    },
+    "XOM": {
+      "earnings_press_release": 33,
+      "full_text": 32,
+      "full_text_8k": 117,
+      "headline": 3371,
+      "mdna": 32,
+      "news_summary": 1374,
+      "risk_factors": 9
+    },
+    "JNJ": {
+      "earnings_press_release": 31,
+      "full_text": 32,
+      "full_text_8k": 88,
+      "headline": 1673,
+      "mdna": 32,
+      "news_summary": 1296,
+      "risk_factors": 11
+    },
+    "TSLA": {
+      "earnings_press_release": 65,
+      "full_text": 32,
+      "full_text_8k": 108,
+      "headline": 10605,
+      "mdna": 32,
+      "news_summary": 6903,
+      "risk_factors": 22
+    },
+    "META": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 71,
+      "headline": 2085,
+      "mdna": 32,
+      "news_summary": 1881,
+      "risk_factors": 32
+    },
+    "NFLX": {
+      "earnings_press_release": 34,
+      "full_text": 32,
+      "full_text_8k": 66,
+      "headline": 3585,
+      "mdna": 32,
+      "news_summary": 2936,
+      "risk_factors": 9
+    },
+    "GOOGL": {
+      "earnings_press_release": 33,
+      "full_text": 32,
+      "full_text_8k": 88,
+      "headline": 7096,
+      "mdna": 32,
+      "news_summary": 6373,
+      "risk_factors": 20
+    },
+    "MU": {
+      "earnings_press_release": 30,
+      "full_text": 31,
+      "full_text_8k": 93,
+      "headline": 6728,
+      "mdna": 31,
+      "news_summary": 5122,
+      "risk_factors": 31
+    },
+    "BAC": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 93,
+      "headline": 2299,
+      "mdna": 32,
+      "news_summary": 2117,
+      "risk_factors": 11
+    },
+    "AMD": {
+      "earnings_press_release": 33,
+      "full_text": 32,
+      "full_text_8k": 90,
+      "headline": 6064,
+      "mdna": 32,
+      "news_summary": 3751,
+      "risk_factors": 32
+    },
+    "BA": {
+      "earnings_press_release": 34,
+      "full_text": 32,
+      "full_text_8k": 103,
+      "headline": 3745,
+      "mdna": 32,
+      "news_summary": 1774,
+      "risk_factors": 19
+    },
+    "INTC": {
+      "earnings_press_release": 33,
+      "full_text": 32,
+      "full_text_8k": 118,
+      "headline": 5990,
+      "mdna": 32,
+      "news_summary": 3478,
+      "risk_factors": 1
+    },
+    "C": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 89,
+      "headline": 2187,
+      "mdna": 32,
+      "news_summary": 1492,
+      "risk_factors": 0
+    },
+    "T": {
+      "earnings_press_release": 34,
+      "full_text": 33,
+      "full_text_8k": 163,
+      "headline": 2510,
+      "mdna": 32,
+      "news_summary": 1065,
+      "risk_factors": 13
+    },
+    "WFC": {
+      "earnings_press_release": 32,
+      "full_text": 40,
+      "full_text_8k": 107,
+      "headline": 2375,
+      "mdna": 8,
+      "news_summary": 999,
+      "risk_factors": 13
+    },
+    "V": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 101,
+      "headline": 880,
+      "mdna": 32,
+      "news_summary": 446,
+      "risk_factors": 10
+    },
+    "GE": {
+      "earnings_press_release": 35,
+      "full_text": 32,
+      "full_text_8k": 110,
+      "headline": 2618,
+      "mdna": 32,
+      "news_summary": 1039,
+      "risk_factors": 2
+    },
+    "CSCO": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 90,
+      "headline": 1439,
+      "mdna": 32,
+      "news_summary": 1141,
+      "risk_factors": 32
+    },
+    "AVGO": {
+      "earnings_press_release": 31,
+      "full_text": 31,
+      "full_text_8k": 102,
+      "headline": 3275,
+      "mdna": 31,
+      "news_summary": 2767,
+      "risk_factors": 31
+    },
+    "HD": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 83,
+      "headline": 1441,
+      "mdna": 32,
+      "news_summary": 960,
+      "risk_factors": 12
+    },
+    "BRK-B": {
+      "earnings_press_release": 31,
+      "full_text": 32,
+      "full_text_8k": 62,
+      "headline": 1059,
+      "mdna": 32,
+      "news_summary": 929,
+      "risk_factors": 11
+    },
+    "PFE": {
+      "earnings_press_release": 34,
+      "full_text": 34,
+      "full_text_8k": 88,
+      "headline": 1542,
+      "mdna": 27,
+      "news_summary": 1256,
+      "risk_factors": 14
+    },
+    "CMCSA": {
+      "earnings_press_release": 33,
+      "full_text": 32,
+      "full_text_8k": 104,
+      "headline": 1810,
+      "mdna": 32,
+      "news_summary": 813,
+      "risk_factors": 11
+    },
+    "ORCL": {
+      "earnings_press_release": 32,
+      "full_text": 31,
+      "full_text_8k": 69,
+      "headline": 4362,
+      "mdna": 31,
+      "news_summary": 3245,
+      "risk_factors": 22
+    },
+    "WMT": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 98,
+      "headline": 4466,
+      "mdna": 32,
+      "news_summary": 2310,
+      "risk_factors": 9
+    },
+    "DIS": {
+      "earnings_press_release": 32,
+      "full_text": 32,
+      "full_text_8k": 117,
+      "headline": 4389,
+      "mdna": 32,
+      "news_summary": 1506,
+      "risk_factors": 28
+    }
+  },
+  "zero_count_sections_by_ticker": {
+    "C": [
+      "risk_factors"
+    ]
+  },
+  "section_coverage_columns": [
+    "ticker",
+    "accession_number",
+    "form",
+    "role",
+    "filename",
+    "period_tag",
+    "section",
+    "status",
+    "words",
+    "method"
+  ],
+  "date_range": [
+    "2019-01-02",
+    "2026-12-01"
+  ],
+  "by_period_tag": {
+    "extended_2026": 171994,
+    "historical_research_2019_2025": 50264
+  },
+  "verdict_complete": true
+}

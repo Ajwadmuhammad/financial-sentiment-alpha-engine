@@ -1,0 +1,174 @@
+{
+  "benchmark": "Financial PhraseBank v1.0 (CC BY-NC-SA 3.0)",
+  "disclosure": "ProsusAI/finbert was trained on Financial PhraseBank; its scores here are in-sample (optimistic). LM and the embedding scorer were not trained on it.",
+  "subsets": {
+    "AllAgree": {
+      "finbert": {
+        "n": 2264,
+        "accuracy": 0.9717314487632509,
+        "f1_positive": 0.9620034542314335,
+        "f1_negative": 0.9430379746835442,
+        "f1_neutral": 0.9824689554419282,
+        "macro_f1": 0.962503461452302,
+        "confusion": {
+          "positive": {
+            "positive": 557,
+            "negative": 12,
+            "neutral": 1
+          },
+          "negative": {
+            "positive": 4,
+            "negative": 298,
+            "neutral": 1
+          },
+          "neutral": {
+            "positive": 27,
+            "negative": 19,
+            "neutral": 1345
+          }
+        }
+      },
+      "loughran_mcdonald": {
+        "n": 2264,
+        "accuracy": 0.6598939929328622,
+        "f1_positive": 0.2616033755274262,
+        "f1_negative": 0.4303350970017636,
+        "f1_neutral": 0.7870769230769231,
+        "macro_f1": 0.49300513186870426,
+        "confusion": {
+          "positive": {
+            "positive": 93,
+            "negative": 71,
+            "neutral": 406
+          },
+          "negative": {
+            "positive": 7,
+            "negative": 122,
+            "neutral": 174
+          },
+          "neutral": {
+            "positive": 41,
+            "negative": 71,
+            "neutral": 1279
+          }
+        }
+      },
+      "label_distribution": {
+        "neutral": 1391,
+        "positive": 570,
+        "negative": 303
+      },
+      "embedding_logreg_cv": {
+        "n": 2264,
+        "accuracy": 0.8904593639575972,
+        "f1_positive": 0.7992599444958371,
+        "f1_negative": 0.8111888111888111,
+        "f1_neutral": 0.9405217391304348,
+        "macro_f1": 0.8503234982716944,
+        "confusion": {
+          "positive": {
+            "positive": 432,
+            "negative": 35,
+            "neutral": 103
+          },
+          "negative": {
+            "positive": 42,
+            "negative": 232,
+            "neutral": 29
+          },
+          "neutral": {
+            "positive": 37,
+            "negative": 2,
+            "neutral": 1352
+          }
+        },
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "protocol": "stratified 5-fold CV, seeded"
+      }
+    },
+    "50Agree": {
+      "finbert": {
+        "n": 4846,
+        "accuracy": 0.8895996698307883,
+        "f1_positive": 0.8619505494505495,
+        "f1_negative": 0.8785607196401799,
+        "f1_neutral": 0.9070877708409842,
+        "macro_f1": 0.8825330133105712,
+        "confusion": {
+          "positive": {
+            "positive": 1255,
+            "negative": 22,
+            "neutral": 86
+          },
+          "negative": {
+            "positive": 7,
+            "negative": 586,
+            "neutral": 11
+          },
+          "neutral": {
+            "positive": 287,
+            "negative": 122,
+            "neutral": 2470
+          }
+        }
+      },
+      "loughran_mcdonald": {
+        "n": 4846,
+        "accuracy": 0.6324803962030541,
+        "f1_positive": 0.3531870428422153,
+        "f1_negative": 0.43076923076923085,
+        "f1_neutral": 0.74909200968523,
+        "macro_f1": 0.5110160944322254,
+        "confusion": {
+          "positive": {
+            "positive": 338,
+            "negative": 110,
+            "neutral": 915
+          },
+          "negative": {
+            "positive": 13,
+            "negative": 252,
+            "neutral": 339
+          },
+          "neutral": {
+            "positive": 200,
+            "negative": 204,
+            "neutral": 2475
+          }
+        }
+      },
+      "label_distribution": {
+        "neutral": 2879,
+        "positive": 1363,
+        "negative": 604
+      },
+      "embedding_logreg_cv": {
+        "n": 4846,
+        "accuracy": 0.7719768881551795,
+        "f1_positive": 0.6398687448728466,
+        "f1_negative": 0.7023705004389816,
+        "f1_neutral": 0.8376124284546198,
+        "macro_f1": 0.7266172245888161,
+        "confusion": {
+          "positive": {
+            "positive": 780,
+            "negative": 59,
+            "neutral": 524
+          },
+          "negative": {
+            "positive": 53,
+            "negative": 400,
+            "neutral": 151
+          },
+          "neutral": {
+            "positive": 242,
+            "negative": 76,
+            "neutral": 2561
+          }
+        },
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "protocol": "stratified 5-fold CV, seeded"
+      }
+    }
+  }
+}
