@@ -293,6 +293,48 @@ def daily_strategy(strategy: str) -> pd.DataFrame:
              f"FROM '{pq('daily')}' WHERE strategy = ? ORDER BY trading_date", [strategy])
 
 
+def benchmark_returns(trading_dates: pd.Series) -> pd.Series:
+    previous_month = (pd.Timestamp(trading_dates.iloc[0]) - pd.Timedelta(days=30)).date().isoformat()
+    price = prices((CFG.universe.benchmark,), previous_month, trading_dates.iloc[-1])
+    return price.set_index("trading_date")["adj_close"].pct_change(fill_method=None).reindex(trading_dates)
+
+
+@dataclass
+class RollingBacktest:
+    daily: pd.DataFrame
+    strategy: dict
+    benchmark: dict
+
+    @property
+    def year(self) -> str:
+        return self.daily["trading_date"].iloc[-1][:4]
+
+
+@st.cache_data(show_spinner=False)
+def rolling_backtest(strategy: str) -> Optional[RollingBacktest]:
+    """Compute year-to-date statistics from the strategy's latest daily simulation."""
+    from alpha_engine.backtesting.engine import factor_regression, performance
+
+    daily = daily_strategy(strategy).dropna(subset=["net_ret"])
+    if daily.empty:
+        return None
+    year = daily["trading_date"].iloc[-1][:4]
+    daily = daily[daily["trading_date"].str.startswith(year)]
+    if len(daily) < 2:
+        return None
+
+    by_date = daily.set_index("trading_date")
+    metrics = performance(by_date["net_ret"], by_date["turnover"])
+    if P["factors"].is_file():
+        factors = q(f"SELECT trading_date, mkt_rf, smb, hml, mom FROM '{pq('factors')}' "
+                    "WHERE trading_date BETWEEN ? AND ?", [by_date.index[0], by_date.index[-1]])
+        fit = factor_regression(by_date["net_ret"], factors.set_index("trading_date"))
+        metrics.update({f"ff_{name}": value for name, value in fit.items()})
+    market = benchmark_returns(daily["trading_date"]) if P["prices"].is_file() else pd.Series(dtype=float)
+    market_metrics = performance(market) if not market.empty and market.notna().all() else {}
+    return RollingBacktest(daily, metrics, market_metrics)
+
+
 @st.cache_data(show_spinner=False)
 def strategies() -> List[str]:
     return q(f"SELECT DISTINCT strategy FROM '{pq('daily')}' ORDER BY 1")["strategy"].tolist()

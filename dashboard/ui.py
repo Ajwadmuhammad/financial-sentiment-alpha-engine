@@ -207,10 +207,11 @@ def end_label(fig, x, y, text: str, color: str):
 SPLIT = {
     "in_sample": "Design years (2019–2022)",
     "out_of_sample": "Test years (2023–2025)",
-    "holdout_2026": "2026 follow-up",
+    "latest_year": "Latest year to date",
+    "holdout_2026": "Archived 2026 evaluation",
     "full_2019_2025": "All years 2019–2025",
     "walk_forward_oos_2020_2025": "Walk-forward 2020–2025",
-    "walk_forward_holdout_2026": "Walk-forward 2026",
+    "walk_forward_holdout_2026": "Archived walk-forward 2026",
 }
 SPLIT_SHORT = {"in_sample": "Design years", "out_of_sample": "Test years", "holdout_2026": "2026 follow-up",
                "full_2019_2025": "All years", "walk_forward_oos_2020_2025": "Walk-forward 2020–25",

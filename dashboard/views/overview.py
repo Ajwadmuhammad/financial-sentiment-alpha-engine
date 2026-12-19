@@ -7,28 +7,36 @@ import streamlit as st
 import data
 import ui
 
-PERIODS = ("in_sample", "out_of_sample", "holdout_2026")
+PERIODS = ("in_sample", "out_of_sample", "latest_year")
 
 
 def show_result(summary, primary):
     strategy = summary[(summary["strategy"] == primary) & (summary["returns"] == "net")]
     benchmark = summary[summary["strategy"] == "SPY_buy_and_hold"]
-    periods = [period for period in ("holdout_2026", "out_of_sample") if period in strategy["split"].values]
+    recent = data.rolling_backtest(primary)
+    periods = ["latest_year"] if recent else []
+    if "out_of_sample" in strategy["split"].values:
+        periods.append("out_of_sample")
     if not periods:
-        st.info("The main strategy's follow-up and historical test results are unavailable.")
+        st.info("The main strategy's year-to-date and historical test results are unavailable.")
         return
 
-    period = st.radio("Study period", periods, format_func=ui.SPLIT.get, horizontal=True)
-    evaluation = data.CFG.evaluation
-    selected_dates = evaluation.final_holdout if period == "holdout_2026" else evaluation.out_of_sample
-    start, end = ui.display_date(selected_dates.start_date), ui.display_date(selected_dates.end_date)
-    result = strategy.loc[strategy["split"] == period].iloc[0]
-    market = benchmark.loc[benchmark["split"] == period]
-    market_result = market.iloc[0] if not market.empty else {}
+    labels = {**ui.SPLIT, **({"latest_year": f"{recent.year} year to date"} if recent else {})}
+    period = st.radio("Study period", periods, format_func=labels.get, horizontal=True)
+    if period == "latest_year":
+        start, end = recent.daily["trading_date"].iloc[[0, -1]]
+        result, market_result = recent.strategy, recent.benchmark
+    else:
+        evaluation = data.CFG.evaluation.out_of_sample
+        start, end = evaluation.start_date, evaluation.end_date
+        result = strategy.loc[strategy["split"] == period].iloc[0]
+        market = benchmark.loc[benchmark["split"] == period]
+        market_result = market.iloc[0] if not market.empty else {}
 
     with st.container(border=True):
-        st.subheader(f"{ui.SPLIT[period]} results")
-        st.caption(f"Evaluation window · {start} to {end}")
+        st.subheader(f"{labels[period]} results")
+        window = "Simulated trading sessions" if period == "latest_year" else "Evaluation window"
+        st.caption(f"{window} · {ui.display_date(start)} to {ui.display_date(end)}")
         st.write("The simulation ranked 30 US stocks by news and filing tone, bought the highest-ranked group, "
                  "and shorted the lowest-ranked group. Strategy returns include trading and borrowing costs.")
         metrics = st.columns(3)
@@ -39,9 +47,9 @@ def show_result(summary, primary):
                          else "After trading and borrowing costs")
         market_note = (f"{ui.pct(market_total)} over the study period" if pd.notna(market_total)
                        else "Buy-and-hold reference (SPY)")
-        ui.kpi(metrics[0], "Strategy return per year", ui.pct(result.annual_return), strategy_note, lead=True)
+        ui.kpi(metrics[0], "Strategy return per year", ui.pct(result.get("annual_return")), strategy_note, lead=True)
         ui.kpi(metrics[1], "S&P 500 return per year", ui.pct(market_result.get("annual_return")), market_note)
-        ui.kpi(metrics[2], "Largest strategy loss from a peak", ui.pct(result.max_drawdown),
+        ui.kpi(metrics[2], "Largest strategy loss from a peak", ui.pct(result.get("max_drawdown")),
                "During the selected study period")
         ui.factor_finding(result)
 
@@ -50,21 +58,24 @@ def show_result(summary, primary):
             st.caption(f"The factor test covers {int(factor_days):,} of {int(strategy_days):,} sessions "
                        "because reference factor data ends before the simulation.")
 
-    st.subheader("Results across the three study periods")
+    st.subheader("Results by study period")
+    comparison = strategy.set_index("split")[["annual_return", "sharpe"]].reindex(PERIODS)
+    comparison["benchmark"] = benchmark.set_index("split")["annual_return"].reindex(PERIODS)
+    if recent:
+        comparison.loc["latest_year"] = [
+            recent.strategy.get("annual_return"), recent.strategy.get("sharpe"), recent.benchmark.get("annual_return")
+        ]
+    comparison = comparison.dropna(how="all")
+    comparison.index = comparison.index.map(labels)
     fig = go.Figure()
-    for rows, name, color in ((strategy, "Strategy after costs", ui.ACCENT),
-                              (benchmark, "S&P 500", ui.MUTED)):
-        annual = rows.set_index("split")["annual_return"].reindex(PERIODS)
-        fig.add_bar(x=["2019–22 · Design", "2023–25 · Test", "2026 · Follow-up"],
-                    y=annual.to_numpy(), name=name, marker_color=color,
+    for col, name, color in (("annual_return", "Strategy after costs", ui.ACCENT),
+                             ("benchmark", "S&P 500", ui.MUTED)):
+        fig.add_bar(x=comparison.index, y=comparison[col], name=name, marker_color=color,
                     hovertemplate="%{y:+.1%}<extra>%{fullData.name}</extra>")
     fig.update_layout(barmode="group", yaxis_title="Annualized return", yaxis_tickformat=".0%",
                       margin=dict(t=35, b=35), hovermode="x unified")
     ui.chart(fig, 320)
     with st.expander("View the study-period results as a table"):
-        comparison = strategy.set_index("split")[["annual_return", "sharpe"]].reindex(PERIODS)
-        comparison["benchmark"] = benchmark.set_index("split")["annual_return"].reindex(PERIODS)
-        comparison.index = comparison.index.map(ui.SPLIT)
         st.dataframe(comparison, width="stretch", column_config={
             "_index": "Study period",
             "annual_return": st.column_config.NumberColumn("Strategy return per year", format="percent"),
@@ -72,8 +83,9 @@ def show_result(summary, primary):
             "benchmark": st.column_config.NumberColumn("S&P 500 return per year", format="percent"),
         })
         st.caption("The Sharpe ratio compares average returns with how much daily returns vary.")
-    end = ui.display_date(data.CFG.evaluation.final_holdout.end_date)
-    st.caption(f"The follow-up study uses a fixed cutoff of {end}. Newer data appears in the monitoring dates below.")
+    if recent:
+        st.caption("Year-to-date results update when the backtest publishes another trading session. "
+                   "The original 2026 evaluation is available in Reports.")
 
 
 def show_freshness(dates):

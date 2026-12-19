@@ -39,6 +39,7 @@ def fixtures(tmp_path_factory):
     panel.to_parquet(d / "panel.parquet")
     pd.DataFrame([{"trading_date": dt, "ticker": t, **{f"car_ff_tr_{h}": rng.normal(0, .01) for h in (1, 3, 5, 10)}}
                   for dt in dates for t in tickers]).to_parquet(d / "forward.parquet")
+    dates += ["2026-01-02", "2026-11-20", "2026-12-17", "2026-12-18"]
     daily = pd.concat([pd.DataFrame({"trading_date": dates, "gross_ret": rng.normal(0, .005, len(dates)),
                                      "net_ret": rng.normal(0, .005, len(dates)), "cost": 1e-4, "borrow": 1e-5,
                                      "turnover": .1, "n_long": 3, "n_short": 3, "invested": True, "strategy": s})
@@ -94,10 +95,11 @@ def test_final_branch_renders(fixtures, page):
     assert not at.exception, f"{page}: {[e.value for e in at.exception]}"
     assert "processing" not in " ".join(m.value for m in at.markdown).lower()
     if page == "overview":
-        assert at.radio[0].value == "holdout_2026"
-        assert at.subheader[0].value == "2026 follow-up results"
+        assert at.radio[0].value == "latest_year"
+        assert at.subheader[0].value == "2026 year to date results"
+        assert "18 Dec 2026" in " ".join(item.value for item in at.caption)
         finding = next(m.value for m in at.markdown if "class='finding'" in m.value)
-        assert "No clear edge" in finding and "+6.0% per year" in finding and "80 trading sessions" in finding
+        assert "Not enough data" in finding
         assert not at.metric
         assert any("Headlines were collected through" in item.value for item in at.warning)
         assert any(expander.label == "Latest headlines awaiting scores" for expander in at.expander)

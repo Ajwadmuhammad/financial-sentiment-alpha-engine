@@ -29,19 +29,30 @@ def render():
     strategy = fields[0].selectbox("Strategy", choices, index=choices.index(primary) if primary in choices else 0,
                                    format_func=ui.strategy_label)
     results = summary[(summary["strategy"] == strategy) & (summary["returns"] == "net")]
+    recent = data.rolling_backtest(strategy) if strategy != "walk_forward" else None
     periods = results["split"].drop_duplicates().tolist()
-    preferred = next((key for key in ("holdout_2026", "walk_forward_holdout_2026", "out_of_sample")
+    labels = dict(ui.SPLIT)
+    if recent:
+        periods = ["latest_year", *(key for key in periods if key != "holdout_2026")]
+        labels["latest_year"] = f"{recent.year} year to date"
+    preferred = next((key for key in ("latest_year", "out_of_sample", "walk_forward_holdout_2026")
                       if key in periods), periods[0])
     period = fields[1].selectbox("Study period", periods, index=periods.index(preferred),
-                                 format_func=lambda key: ui.SPLIT.get(key, key))
-    result = results[results["split"] == period].iloc[0]
-    market = summary[(summary["strategy"] == "SPY_buy_and_hold") & (summary["split"] == period)]
-    market_return = market.iloc[0]["annual_return"] if not market.empty else None
+                                 format_func=lambda key: labels.get(key, key))
+    if period == "latest_year":
+        result, market_result = recent.strategy, recent.benchmark
+        start, end = recent.daily["trading_date"].iloc[[0, -1]]
+        st.caption(f"Simulated trading sessions · {ui.display_date(start)} to {ui.display_date(end)}")
+    else:
+        result = results[results["split"] == period].iloc[0]
+        market = summary[(summary["strategy"] == "SPY_buy_and_hold") & (summary["split"] == period)]
+        market_result = market.iloc[0] if not market.empty else {}
 
     m = st.columns(3)
     ui.kpi(m[0], "Strategy return per year", ui.pct(result["annual_return"]),
-           "After trading and borrowing costs", lead=True)
-    ui.kpi(m[1], "S&P 500 return per year", ui.pct(market_return), "Buy-and-hold reference (SPY)")
+           f"{ui.pct(result.get('total_return'))} over the study period" if pd.notna(result.get("total_return"))
+           else "After trading and borrowing costs", lead=True)
+    ui.kpi(m[1], "S&P 500 return per year", ui.pct(market_result.get("annual_return")), "Buy-and-hold reference (SPY)")
     ui.kpi(m[2], "Largest loss from a peak", ui.pct(result["max_drawdown"]),
            "Largest percentage drop from an earlier high")
     ui.factor_finding(result)
@@ -56,7 +67,7 @@ def render():
         "walk_forward_oos_2020_2025": ("2020-01-01", ev.out_of_sample.end_date),
         "walk_forward_holdout_2026": (ev.final_holdout.start_date, ev.final_holdout.end_date),
     }
-    daily = data.daily_strategy(strategy)
+    daily = recent.daily if period == "latest_year" else data.daily_strategy(strategy)
     if period in spans:
         start, end = spans[period]
         daily = daily[daily["trading_date"].between(start, end)]
@@ -125,10 +136,7 @@ def render():
 
 def show_chart(daily):
     first, last = daily["trading_date"].iloc[[0, -1]]
-    previous_month = (pd.Timestamp(first) - pd.Timedelta(days=30)).date().isoformat()
-    prices = data.prices(("SPY",), previous_month, last)
-    market_returns = prices.set_index("trading_date")["adj_close"].pct_change(fill_method=None)
-    market_returns = market_returns.reindex(daily["trading_date"]).dropna()
+    market_returns = data.benchmark_returns(daily["trading_date"]).dropna()
     start = (pd.Timestamp(first) - pd.Timedelta(days=1)).date().isoformat()
     fig = go.Figure()
     for dates, returns, name, color in (
