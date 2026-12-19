@@ -14,10 +14,6 @@ import ui
 
 def render():
     ui.header("Prices", "Daily stock prices for the 30 companies and the S&P 500 (SPY), from Yahoo Finance.")
-    ui.how_to_read(
-        "Each <b>candle</b> is one trading day. The body runs from the opening to the closing price, filled blue when "
-        "the price rose and orange when it fell, and the thin line shows the day's high and low. Returns use prices "
-        "adjusted for dividends and stock splits, so they show what an investor actually earned.")
     uni = data.universe()
     b = data.price_bounds()
     labels = {r.ticker: f"{r.ticker} · {r.company_name}" for r in uni.itertuples()}
@@ -31,10 +27,11 @@ def render():
     if df.empty:
         ui.unavailable("No prices", "No price records for this selection.")
         return
-    df["ret"] = df["adj_close"].pct_change()
+    df["ret"] = df["adj_close"].pct_change(fill_method=None)
     full = data.prices((ticker,), b["lo"], b["hi"])
-    full["ret"] = full["adj_close"].pct_change()
+    full["ret"] = full["adj_close"].pct_change(fill_method=None)
     last = df.iloc[-1]
+    st.caption(f"Latest session in this selection for {ticker}: {last.trading_date}")
 
     def period_ret(days):
         cut = (date.fromisoformat(last.trading_date) - timedelta(days=days)).isoformat()
@@ -44,20 +41,27 @@ def render():
     c = st.columns(5)
     ui.kpi(c[0], f"Close · {last.trading_date}", f"${last.close:,.2f}",
            f"open ${last.open:,.2f} · high ${last.high:,.2f} · low ${last.low:,.2f}", lead=True)
-    ui.kpi(c[1], "Last day", ui.pct(df.ret.iloc[-1], 2))
+    ui.kpi(c[1], "Last trading day", ui.pct(full.set_index("trading_date").at[last.trading_date, "ret"], 2))
     ui.kpi(c[2], "Last month", ui.pct(period_ret(30)))
     ui.kpi(c[3], "Last year", ui.pct(period_ret(365)))
     ui.kpi(c[4], "Volatility (yearly)", f"{df.ret.std() * np.sqrt(252) * 100:.0f}%", "how much the price swings, over the chosen period")
 
+    show_candles = st.toggle("Show candlesticks")
+    if show_candles:
+        st.caption("Each candle shows the opening and closing price and the day’s high and low.")
     fig = make_subplots(rows=2, cols=1, shared_xaxes=True, row_heights=[0.78, 0.22], vertical_spacing=0.04)
-    fig.add_trace(go.Candlestick(x=df.trading_date, open=df.open, high=df.high, low=df.low, close=df.close, name=ticker,
-                                 increasing=dict(line=dict(color=ui.POS), fillcolor=ui.POS),
-                                 decreasing=dict(line=dict(color=ui.NEG), fillcolor=ui.NEG)), row=1, col=1)
+    if show_candles:
+        fig.add_trace(go.Candlestick(x=df.trading_date, open=df.open, high=df.high, low=df.low, close=df.close,
+                                     name=ticker, increasing=dict(line=dict(color=ui.POS), fillcolor=ui.POS),
+                                     decreasing=dict(line=dict(color=ui.NEG), fillcolor=ui.NEG)), row=1, col=1)
+    else:
+        fig.add_trace(go.Scatter(x=df.trading_date, y=df.close, name="Closing price",
+                                 line=dict(color=ui.ACCENT, width=2)), row=1, col=1)
     fig.add_bar(x=df.trading_date, y=df.volume, name="Shares traded", marker_color=ui.FAINT, row=2, col=1)
     fig.update_layout(xaxis_rangeslider_visible=False, showlegend=False, hovermode="x")
     fig.update_yaxes(tickprefix="$", row=1, col=1)
     fig.update_yaxes(title_text="volume", row=2, col=1)
-    ui.chart(fig, 520, f"{labels[ticker]}", "Daily price (not adjusted) and number of shares traded")
+    ui.chart(fig, 520, f"{labels[ticker]}", "Daily price and shares traded. Return charts below include dividends.")
 
     a, bcol = st.columns(2)
     with a:
@@ -80,7 +84,7 @@ def render():
     cmp = data.prices(tuple(picks), start, end)
     if not cmp.empty:
         w = cmp.pivot(index="trading_date", columns="ticker", values="adj_close")
-        rets = w.pct_change()
+        rets = w.pct_change(fill_method=None)
         norm = w / w.iloc[0] - 1
         fig4 = go.Figure()
         others = [t for t in norm.columns if t != "SPY"]
@@ -97,7 +101,8 @@ def render():
         st.dataframe(stats, width="stretch", column_config={
             "Total return": st.column_config.NumberColumn(format="percent"),
             "Volatility (yearly)": st.column_config.NumberColumn(format="percent"),
-            "Sharpe ratio": st.column_config.NumberColumn(format="%.2f", help="Assumes a 0% risk-free rate"),
-            "Moves with SPY (correlation)": st.column_config.NumberColumn(format="%.2f", help="1 = moves exactly with SPY")})
+            "Sharpe ratio": st.column_config.NumberColumn(format="%.2f"),
+            "Moves with SPY (correlation)": st.column_config.NumberColumn(format="%.2f")})
+        st.caption("Sharpe uses a 0% risk-free rate. A correlation near 1 means the stock tended to move with SPY.")
     st.caption("Source: Yahoo Finance via yfinance. Returns use prices adjusted for splits and dividends; the candles "
                "show unadjusted prices.")

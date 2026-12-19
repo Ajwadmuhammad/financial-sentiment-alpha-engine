@@ -109,7 +109,8 @@ _SEEN = {"version": None}
 
 def data_version() -> tuple:
     """Modification times of the outputs a daily update rewrites (cheap: stat calls only)."""
-    return tuple(_mtime(P[k]) for k in ("gold_v2_manifest", "panel", "daily", "report", "prices", "last_update"))
+    return (tuple(_mtime(path) for path in P.values()),
+            tuple((path.name, _mtime(path)) for path in sorted(TABLES.glob("*.csv"))))
 
 
 def invalidate_if_changed() -> bool:
@@ -142,15 +143,10 @@ def recent_headlines(days: int = 7, limit: int = 200) -> pd.DataFrame:
 
 
 # ------------------------------------------------------------------- queries
-@st.cache_resource(show_spinner=False)
-def _con() -> duckdb.DuckDBPyConnection:
-    con = duckdb.connect(":memory:")
-    con.execute(f"SET threads={max(1, min(2, CFG.hardware.max_worker_threads))}")
-    return con
-
-
 def q(sql: str, params: Optional[list] = None) -> pd.DataFrame:
-    return _con().execute(sql, params or []).df()
+    threads = str(max(1, min(2, CFG.hardware.max_worker_threads)))
+    with duckdb.connect(":memory:", config={"threads": threads}) as con:
+        return con.execute(sql, params or []).df()
 
 
 def pq(name: str) -> str:
@@ -166,6 +162,36 @@ def universe() -> pd.DataFrame:
 def price_bounds() -> Dict[str, str]:
     r = q(f"SELECT min(trading_date) lo, max(trading_date) hi, count(DISTINCT ticker) n FROM '{pq('prices')}'")
     return {"lo": r.lo[0], "hi": r.hi[0], "n": int(r.n[0])}
+
+
+@st.cache_data(show_spinner=False)
+def overview_dates(gold_final: bool, backtest_final: bool) -> Dict[str, Optional[str]]:
+    """Use dates inside each dataset rather than the date recorded by the last updater."""
+    def latest(name: str, column: str, condition: str = "") -> Optional[str]:
+        if not P[name].is_file():
+            return None
+        value = q(f"SELECT max(left(CAST({column} AS VARCHAR), 10)) AS latest "
+                  f"FROM '{pq(name)}' {condition}").latest.iloc[0]
+        return None if pd.isna(value) else str(value)
+
+    return {
+        "prices": latest("prices", "trading_date"),
+        "filings": latest("filings", "filing_date"),
+        "headlines": latest("news", "publication_timestamp_utc", "WHERE link_status = 'validated'"),
+        "scored_headlines": latest("gold_v2", "published_at_utc", "WHERE unit_type = 'headline'")
+        if gold_final else None,
+        "backtest": latest("daily", "trading_date") if backtest_final else None,
+    }
+
+
+@st.cache_data(show_spinner=False)
+def headlines_after_score_date(score_date: str, limit: int = 20) -> pd.DataFrame:
+    """A read-only preview of validated headlines newer than the scored date."""
+    return q(f"SELECT left(CAST(publication_timestamp_utc AS VARCHAR), 10) AS date, "
+             f"ticker, headline, publisher FROM '{pq('news')}' "
+             "WHERE link_status = 'validated' "
+             "AND left(CAST(publication_timestamp_utc AS VARCHAR), 10) > ? "
+             "ORDER BY publication_timestamp_utc DESC LIMIT ?", [score_date, limit])
 
 
 @st.cache_data(show_spinner=False)
@@ -236,10 +262,11 @@ def gold_ticker(ticker: str) -> pd.DataFrame:
 
 @st.cache_data(show_spinner=False)
 def gold_headlines(ticker: str, limit: int = 300) -> pd.DataFrame:
-    return q(f"SELECT g.actionable_trading_date, g.source, n.publisher, n.headline, g.finbert_positive, g.finbert_negative, "
-             f"g.finbert_neutral, g.lm_tone, n.document_url FROM '{pq('gold_v2')}' g JOIN '{pq('news')}' n "
-             f"ON g.unit_id = n.silver_hash WHERE g.ticker = ? AND g.unit_type='headline' "
-             f"ORDER BY g.actionable_trading_date DESC LIMIT {int(limit)}", [ticker])
+    return q(f"SELECT left(g.published_at_utc, 10) AS published_date, g.actionable_trading_date, "
+             f"g.source, n.publisher, n.headline, g.finbert_label, g.finbert_net, g.lm_tone, n.document_url "
+             f"FROM '{pq('gold_v2')}' g JOIN '{pq('news')}' n ON g.unit_id = n.silver_hash "
+             f"WHERE g.ticker = ? AND g.unit_type='headline' "
+             f"ORDER BY g.published_at_utc DESC LIMIT ?", [ticker, limit])
 
 
 @st.cache_data(show_spinner=False)

@@ -1,6 +1,8 @@
 """Shared look-and-feel: light report-style theme, metric cards, page headers, plain-English labels, Plotly template."""
 
 import html
+import math
+from datetime import date
 
 import plotly.graph_objects as go
 import plotly.io as pio
@@ -32,9 +34,16 @@ pio.templates.default = "report"
 CSS = f"""
 <style>
 html, body, [class*="css"], .stMarkdown, .stDataFrame, button, input, select, textarea {{font-family: {FONT};}}
-.block-container {{padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1360px;}}
-h1 {{font-size: 1.6rem !important; font-weight: 650 !important; letter-spacing: -.01em; padding-bottom: .1rem !important;}}
-h2, h3 {{font-size: 1.05rem !important; font-weight: 600 !important; letter-spacing: -.005em;}}
+.block-container {{padding-top: 2.6rem; padding-bottom: 3rem; max-width: 1320px;}}
+[data-testid="stVerticalBlockBorderWrapper"] > div {{border-radius: 12px;}}
+[data-testid="stSidebar"] {{border-right: 1px solid {BORDER};}}
+@media (max-width: 640px) {{
+    .block-container {{padding-top: 2rem; padding-left: 1rem; padding-right: 1rem;}}
+}}
+h1 {{font-size: clamp(1.7rem, 2.45vw, 2.45rem) !important; font-weight: 720 !important;
+     letter-spacing: -.035em; padding-bottom: .2rem !important;}}
+h2 {{font-size: 1.35rem !important; font-weight: 650 !important; letter-spacing: -.018em;}}
+h3 {{font-size: 1.14rem !important; font-weight: 650 !important; letter-spacing: -.01em;}}
 [data-testid="stHeaderActionElements"] {{display: none;}}
 [data-testid="stSidebarNav"] a span {{font-size: .9rem;}}
 [data-testid="stSidebarNavSeparator"] {{display: none;}}
@@ -51,14 +60,18 @@ h2, h3 {{font-size: 1.05rem !important; font-weight: 600 !important; letter-spac
 .howto b {{color:{TEXT}; font-weight:600;}}
 
 .kpi {{background:{SURFACE}; border:1px solid {BORDER}; border-radius:8px; padding:14px 16px 13px; height:100%;
-       min-height:112px; display:flex; flex-direction:column;}}
-.kpi .label {{color:{MUTED}; font-size:.78rem; font-weight:500; line-height:1.3; min-height:2.05em;}}
+       min-height:126px; display:flex; flex-direction:column;}}
+.kpi .label {{color:{MUTED}; font-size:.82rem; font-weight:600; line-height:1.3;}}
 .kpi .value {{color:{TEXT}; font-size:1.55rem; font-weight:650; line-height:1.2; margin-top:4px; letter-spacing:-.01em;
               font-variant-numeric: tabular-nums; overflow-wrap:anywhere;}}
 [data-testid="stLogo"] {{height: 2.2rem;}}
 .kpi .value.sm {{font-size:1.15rem;}}
 .kpi .sub {{color:{MUTED}; font-size:.78rem; margin-top:auto; padding-top:6px; line-height:1.35;}}
 .kpi.lead {{border-top:3px solid {ACCENT};}}
+.finding {{background:#EAF1FA; border:1px solid #CCDAEC; border-left:4px solid {ACCENT}; border-radius:8px;
+          padding:1rem 1.1rem; color:{TEXT}; line-height:1.52;}}
+.finding strong {{display:block; font-size:.98rem; margin-bottom:.26rem;}}
+.finding p {{margin:0; font-size:.89rem; color:#334765;}}
 
 .answer {{background:{SURFACE}; border:1px solid {BORDER}; border-radius:8px; padding:18px 20px; margin-bottom:14px;}}
 .answer .k {{color:{MUTED}; font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em;}}
@@ -122,11 +135,45 @@ def pill(text: str, state: str) -> str:
     return tag(text, {"ok": "good", "wait": "warn", "off": ""}.get(state, ""))
 
 
+def evidence_label(t) -> str:
+    if t is None or not math.isfinite(t):
+        return "Not enough data"
+    if t >= 2:
+        return "Positive evidence"
+    if t <= -2:
+        return "Negative evidence"
+    return "No clear edge"
+
+
 def evidence_tag(t) -> str:
-    """Plain-English verdict on a t-statistic: |t| >= 2 is the usual bar for 'not just luck'."""
-    if t is None or t != t:
-        return tag("No test")
-    return tag("Statistically convincing", "good") if abs(t) >= 2 else tag("Could be luck")
+    label = evidence_label(t)
+    return tag(label, {"Positive evidence": "good", "Negative evidence": "warn"}.get(label, ""))
+
+
+def display_date(value) -> str:
+    if not value:
+        return "Unavailable"
+    return date.fromisoformat(str(value)[:10]).strftime("%d %b %Y").lstrip("0")
+
+
+def factor_finding(result):
+    t = result.get("ff_t_alpha")
+    alpha = result.get("ff_alpha_annual")
+    sessions = result.get("ff_n_days")
+    label = evidence_label(t)
+    if label == "Not enough data":
+        detail = "The study period has too few usable observations to estimate a factor-adjusted return."
+    else:
+        sample = f" across {int(sessions):,} trading sessions" if sessions is not None and math.isfinite(sessions) else ""
+        stats = f"{pct(alpha)} per year after adjusting for market factors (t-statistic {num(t)}{sample})."
+        explanation = {
+            "No clear edge": "The estimate is too uncertain to establish whether the strategy added value.",
+            "Positive evidence": "The estimate is positive and clears this study’s approximate statistical threshold.",
+            "Negative evidence": "The estimate is negative and clears this study’s approximate statistical threshold.",
+        }[label]
+        detail = stats + " " + explanation
+    st.markdown(f"<div class='finding'><strong>{html.escape(label)}</strong><p>{html.escape(detail)}</p></div>",
+                unsafe_allow_html=True)
 
 
 def unavailable(title: str, detail: str):
@@ -135,10 +182,9 @@ def unavailable(title: str, detail: str):
 
 def awaiting_gold(what: str, r) -> None:
     prog = f" {r.scored_so_far:,} texts scored so far." if r.scored_so_far else ""
-    unavailable(f"{what}: still processing",
-                "Final sentiment scoring is still running." + prog +
-                " Results built from incomplete data are deliberately not shown. "
-                "This section fills in automatically once scoring, signals and the strategy test have been re-run.")
+    detail = ("This section will be available when its research files finish rebuilding." if r.gold_final else
+              "A complete scoring dataset is required before these results can be shown." + prog)
+    unavailable(f"{what} is awaiting a completed build", detail)
 
 
 def chart(fig, height: int = 340, title: str = "", subtitle: str = ""):
@@ -161,12 +207,12 @@ def end_label(fig, x, y, text: str, color: str):
 SPLIT = {
     "in_sample": "Design years (2019–2022)",
     "out_of_sample": "Test years (2023–2025)",
-    "holdout_2026": "2026 final test",
+    "holdout_2026": "2026 follow-up",
     "full_2019_2025": "All years 2019–2025",
     "walk_forward_oos_2020_2025": "Walk-forward 2020–2025",
     "walk_forward_holdout_2026": "Walk-forward 2026",
 }
-SPLIT_SHORT = {"in_sample": "Design years", "out_of_sample": "Test years", "holdout_2026": "2026 final test",
+SPLIT_SHORT = {"in_sample": "Design years", "out_of_sample": "Test years", "holdout_2026": "2026 follow-up",
                "full_2019_2025": "All years", "walk_forward_oos_2020_2025": "Walk-forward 2020–25",
                "walk_forward_holdout_2026": "Walk-forward 2026"}
 FAMILY = {

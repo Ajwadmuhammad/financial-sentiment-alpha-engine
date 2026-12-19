@@ -1,4 +1,4 @@
-"""Strategy test: how a strategy would have done, vs the S&P 500, with costs, drawdowns and walk-forward selection."""
+"""Compare a historical strategy with the market over the selected study period."""
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -8,116 +8,135 @@ import data
 import ui
 
 
-def _metrics_row(s: pd.DataFrame, strategy: str, split: str, kind: str):
-    x = s[(s.strategy == strategy) & (s.split == split) & (s.returns == kind)]
-    return x.iloc[0] if len(x) else None
-
-
 def render():
-    ui.header("Strategy test", "How each strategy would have done in the past, after trading costs, compared with "
-                               "simply holding the S&P 500.")
-    r = data.readiness()
-    bt = data.CFG.backtest
-    if not r.backtest_final:
-        ui.awaiting_gold("Strategy test results", r)
+    ui.header("Backtest", "Compare the simulated strategy after trading costs with holding the S&P 500.")
+    if not data.readiness().backtest_final:
+        st.info("Backtest results are unavailable for the current build.")
         return
-    ui.how_to_read(
-        f"Each strategy holds equal money long and short, so market moves mostly cancel out. It pays "
-        f"{bt.commission_bps + bt.slippage_bps:g} basis points (0.01% each) per trade and {bt.borrow_bps_per_year:g} "
-        "basis points a year to borrow shares it sells short. <b>Sharpe ratio</b>: return per unit of risk. "
-        "<b>Max drawdown</b>: the worst fall from a previous high. <b>t-statistic</b>: |t| ≥ 2 means unlikely to be luck.")
 
-    summ = data.table("backtest_summary.csv")
-    strats = [s for s in data.strategies() if s != "primary_noborrow_for_crosscheck"]
-    prim = f"{bt.primary_signal}_h{bt.primary_holding_days}"
-    c1, c2 = st.columns(2)
-    strat = c1.selectbox("Strategy", strats, index=strats.index(prim) if prim in strats else 0,
-                         format_func=ui.strategy_label,
-                         help="The main strategy uses the main signal, rebuilt every 5 days. The others are variations.")
-    periods = ["in_sample", "out_of_sample", "holdout_2026", "full_2019_2025"] + (
-        ["walk_forward_oos_2020_2025", "walk_forward_holdout_2026"] if strat == "walk_forward" else [])
-    split = c2.selectbox("Period", periods, index=2 if strat != "walk_forward" else 4, format_func=ui.SPLIT.get)
+    summary = data.table("backtest_summary.csv")
+    if summary.empty:
+        st.info("The backtest summary is unavailable.")
+        return
+    bt = data.CFG.backtest
+    primary = f"{bt.primary_signal}_h{bt.primary_holding_days}"
+    choices = summary.loc[summary["returns"] == "net", "strategy"].drop_duplicates().tolist()
+    choices = [choice for choice in choices if choice != "primary_noborrow_for_crosscheck"]
+    if not choices:
+        st.info("No strategies have results available.")
+        return
+    fields = st.columns(2)
+    strategy = fields[0].selectbox("Strategy", choices, index=choices.index(primary) if primary in choices else 0,
+                                   format_func=ui.strategy_label)
+    results = summary[(summary["strategy"] == strategy) & (summary["returns"] == "net")]
+    periods = results["split"].drop_duplicates().tolist()
+    preferred = next((key for key in ("holdout_2026", "walk_forward_holdout_2026", "out_of_sample")
+                      if key in periods), periods[0])
+    period = fields[1].selectbox("Study period", periods, index=periods.index(preferred),
+                                 format_func=lambda key: ui.SPLIT.get(key, key))
+    result = results[results["split"] == period].iloc[0]
+    market = summary[(summary["strategy"] == "SPY_buy_and_hold") & (summary["split"] == period)]
+    market_return = market.iloc[0]["annual_return"] if not market.empty else None
 
-    net, gross, spy = (_metrics_row(summ, strat, split, "net"), _metrics_row(summ, strat, split, "gross"),
-                       _metrics_row(summ, "SPY_buy_and_hold", split, "benchmark"))
-    if net is None:
-        ui.unavailable("No result", "This strategy has no result for the chosen period.")
-    else:
-        c = st.columns(5)
-        ui.kpi(c[0], "Return per year", ui.pct(net.annual_return),
-               f"before costs {ui.pct(gross.annual_return) if gross is not None else '—'}<br>"
-               f"S&amp;P 500 {ui.pct(spy.annual_return) if spy is not None else '—'}", lead=True)
-        ui.kpi(c[1], "Sharpe ratio", ui.num(net.sharpe),
-               f"before costs {ui.num(gross.sharpe) if gross is not None else '—'}<br>"
-               f"S&amp;P 500 {ui.num(spy.sharpe) if spy is not None else '—'}")
-        ui.kpi(c[2], "Max drawdown", ui.pct(net.max_drawdown),
-               f"S&amp;P 500 {ui.pct(spy.max_drawdown) if spy is not None else '—'}")
-        ui.kpi(c[3], "Edge after market factors", ui.pct(net.get("ff_alpha_annual")),
-               f"{ui.evidence_tag(net.get('ff_t_alpha'))} <span class='small'>t = {ui.num(net.get('ff_t_alpha'))}</span>")
-        ui.kpi(c[4], "Winning days · turnover", f"{net.hit_rate * 100:.0f}%",
-               f"of days with a position<br>portfolio traded {ui.plain(net.annual_turnover, 0)}× a year")
+    m = st.columns(3)
+    ui.kpi(m[0], "Strategy return per year", ui.pct(result["annual_return"]),
+           "After trading and borrowing costs", lead=True)
+    ui.kpi(m[1], "S&P 500 return per year", ui.pct(market_return), "Buy-and-hold reference (SPY)")
+    ui.kpi(m[2], "Largest loss from a peak", ui.pct(result["max_drawdown"]),
+           "Largest percentage drop from an earlier high")
+    ui.factor_finding(result)
+    t = result.get("ff_t_alpha")
 
-    d = data.daily_strategy(strat)
-    spx = data.prices(("SPY",), d.trading_date.min(), d.trading_date.max()).set_index("trading_date")["adj_close"]
-    spx = spx.pct_change().fillna(0)
-    nc, gc, mc = (1 + d.net_ret).cumprod() - 1, (1 + d.gross_ret).cumprod() - 1, (1 + spx).cumprod() - 1
-    fig = go.Figure()
     ev = data.CFG.evaluation
-    for x, lab in ((ev.out_of_sample.start_date, "Test years start"), (ev.final_holdout.start_date, "2026 final test")):
-        fig.add_vline(x=x, line_dash="dot", line_color=ui.FAINT, line_width=1)
-        fig.add_annotation(x=x, y=1, yref="paper", text=lab, showarrow=False, xanchor="left", xshift=4,
-                           font=dict(color=ui.FAINT, size=11))
-    fig.add_scatter(x=spx.index, y=mc, name="S&P 500", line=dict(color=ui.FAINT, width=1.5))
-    fig.add_scatter(x=d.trading_date, y=gc, name="Before costs", line=dict(color=ui.ACCENT, width=1, dash="dot"), opacity=0.45)
-    fig.add_scatter(x=d.trading_date, y=nc, name="After costs", line=dict(color=ui.ACCENT, width=2.2))
-    ui.end_label(fig, spx.index[-1], mc.iloc[-1], f"S&P 500 {ui.pct(mc.iloc[-1], 0)}", ui.MUTED)
-    ui.end_label(fig, d.trading_date.iloc[-1], nc.iloc[-1], f"Strategy {ui.pct(nc.iloc[-1], 0)}", ui.ACCENT)
-    fig.update_layout(yaxis_tickformat=".0%", margin=dict(r=110), legend=dict(y=-0.12, yanchor="top"))
-    ui.chart(fig, 420, "Total return since 2019", ui.strategy_label(strat))
+    spans = {
+        "in_sample": (ev.in_sample.start_date, ev.in_sample.end_date),
+        "out_of_sample": (ev.out_of_sample.start_date, ev.out_of_sample.end_date),
+        "holdout_2026": (ev.final_holdout.start_date, ev.final_holdout.end_date),
+        "full_2019_2025": (ev.in_sample.start_date, ev.out_of_sample.end_date),
+        "walk_forward_oos_2020_2025": ("2020-01-01", ev.out_of_sample.end_date),
+        "walk_forward_holdout_2026": (ev.final_holdout.start_date, ev.final_holdout.end_date),
+    }
+    daily = data.daily_strategy(strategy)
+    if period in spans:
+        start, end = spans[period]
+        daily = daily[daily["trading_date"].between(start, end)]
+    if daily.empty:
+        st.info("Daily returns are unavailable for this strategy and study period.")
+    else:
+        show_chart(daily)
 
-    a, b = st.columns(2)
-    with a:
-        eq = (1 + d.net_ret).cumprod()
-        dd = eq / eq.cummax() - 1
-        f2 = go.Figure(go.Scatter(x=d.trading_date, y=dd, fill="tozeroy", line=dict(color=ui.NEG, width=1),
-                                  fillcolor="rgba(212,107,30,.15)", name="drawdown"))
-        f2.update_layout(yaxis_tickformat=".0%", showlegend=False)
-        ui.chart(f2, 300, "How far below its previous high", "After costs")
-    with b:
-        f3 = go.Figure()
-        f3.add_scatter(x=d.trading_date, y=d.cost.cumsum(), name="Trading costs", line=dict(color=ui.ACCENT))
-        f3.add_scatter(x=d.trading_date, y=d.borrow.cumsum(), name="Borrowing fees", line=dict(color=ui.NEG))
-        f3.update_layout(yaxis_tickformat=".0%", legend=dict(y=-0.15, yanchor="top"))
-        ui.chart(f3, 300, "Costs paid so far", "Share of the portfolio's value, added up since 2019")
+    with st.expander("Risk, costs and statistical details"):
+        st.write(
+            f"The simulation charges {(bt.commission_bps + bt.slippage_bps) / 100:.2f}% of every trade "
+            f"and {bt.borrow_bps_per_year / 100:.2f}% per year on borrowed shares."
+        )
+        st.write(f"**Sharpe ratio:** {ui.num(result.get('sharpe'))}. "
+                 "It measures average return relative to how much daily returns vary.")
+        st.write("The factor test adjusts for the broad market, stock size, value, and momentum. "
+                 "A t-statistic measures the estimate relative to its uncertainty.")
+        if pd.notna(t):
+            st.write(f"For this period the t-statistic is **{ui.num(t)}**. This study uses an approximate "
+                     "threshold of ±2 for evidence in either direction.")
+        if pd.notna(result.get("ff_n_days")) and pd.notna(result.get("n_days")):
+            st.caption(f"The factor test covers {int(result['ff_n_days']):,} of {int(result['n_days']):,} "
+                       "simulated trading sessions. Factor data can end before prices do.")
+        costs = data.table("cost_sensitivity.csv")
+        if not costs.empty and strategy == primary:
+            selected = costs[costs["split"] == period]
+            if not selected.empty:
+                columns = [name for name in ("one_way_cost_bps", "annual_return", "sharpe") if name in selected]
+                st.dataframe(selected[columns].rename(
+                    columns={"one_way_cost_bps": "Cost per trade (basis points)",
+                             "annual_return": "Annualized return", "sharpe": "Sharpe ratio"}),
+                    column_config={"Annualized return": st.column_config.NumberColumn(format="percent")},
+                    hide_index=True, width="stretch")
 
-    st.subheader("What if trading cost more or less?")
-    cost = data.table("cost_sensitivity.csv")
-    if not cost.empty:
-        fig = go.Figure()
-        for i, sp in enumerate(["in_sample", "out_of_sample", "holdout_2026"]):
-            s = cost[cost.split == sp]
-            fig.add_scatter(x=s.one_way_cost_bps, y=s.sharpe, name=ui.SPLIT[sp], mode="lines+markers",
-                            line=dict(color=[ui.FAINT, ui.MUTED, ui.ACCENT][i]))
-        fig.add_vline(x=bt.commission_bps + bt.slippage_bps, line_dash="dot", line_color=ui.FAINT)
-        fig.update_layout(xaxis_title="cost per trade (basis points; the dotted line is the assumption used)",
-                          yaxis_title="Sharpe ratio after costs", hovermode="closest")
-        ui.chart(fig, 320, "Main strategy's Sharpe ratio at different trading costs")
+    if strategy == "walk_forward":
+        with st.expander("How the rule was selected each year"):
+            selections = data.table("walk_forward_choices.csv")
+            if not selections.empty:
+                selections["chosen_spec"] = selections["chosen_spec"].map(ui.strategy_label)
+                st.dataframe(selections, hide_index=True, width="stretch", column_config={
+                    "test_period": "Year traded", "train_window": "Years used to choose",
+                    "chosen_spec": "Rule selected", "train_net_sharpe": "Earlier Sharpe ratio",
+                    "n_eligible_specs": "Rules compared",
+                })
 
-    st.subheader("Walk-forward: choosing the rule using past years only")
-    wf = data.table("walk_forward_choices.csv")
-    if not wf.empty:
-        wf = wf.assign(chosen=wf.chosen_spec.map(ui.strategy_label))
-        cols = [c for c in ("test_period", "train_window", "chosen", "train_net_sharpe", "n_eligible_specs") if c in wf]
-        st.dataframe(wf[cols],
-                     hide_index=True, width="stretch", column_config={
-                         "test_period": st.column_config.TextColumn("Year traded"),
-                         "train_window": st.column_config.TextColumn("Years used to choose"),
-                         "chosen": st.column_config.TextColumn("Rule chosen", width="large"),
-                         "train_net_sharpe": st.column_config.NumberColumn("Its past Sharpe", format="%+.2f"),
-                         "n_eligible_specs": st.column_config.NumberColumn("Rules compared")})
-        st.caption("Each year, the rule with the best after-cost Sharpe ratio in the earlier years is used. This is "
-                   "how someone would have had to choose at the time, without knowing the future.")
+    with st.expander("All strategies and study periods"):
+        display = summary[summary["strategy"] != "primary_noborrow_for_crosscheck"].copy()
+        display["strategy"] = display["strategy"].map(ui.strategy_label)
+        display["split"] = display["split"].map(ui.SPLIT).fillna(display["split"])
+        display["returns"] = display["returns"].map(
+            {"gross": "Before costs", "net": "After costs", "benchmark": "Benchmark"}
+        )
+        st.dataframe(display, hide_index=True, width="stretch",
+                     column_order=["strategy", "split", "returns", "annual_return", "sharpe",
+                                   "max_drawdown", "ff_alpha_annual", "ff_t_alpha"],
+                     column_config={
+                         "strategy": "Strategy", "split": "Study period", "returns": "Return basis",
+                         "annual_return": st.column_config.NumberColumn("Return per year", format="percent"),
+                         "sharpe": st.column_config.NumberColumn("Sharpe ratio", format="%.2f"),
+                         "max_drawdown": st.column_config.NumberColumn("Largest loss from a peak", format="percent"),
+                         "ff_alpha_annual": st.column_config.NumberColumn("Factor-adjusted return", format="percent"),
+                         "ff_t_alpha": st.column_config.NumberColumn("t-statistic", format="%+.2f"),
+                     })
+        st.caption("Blank factor statistics indicate that an estimate was unavailable or does not apply.")
 
-    with st.expander("All strategies and periods (full table)"):
-        t = summ.assign(strategy=summ.strategy.map(ui.strategy_label), split=summ.split.map(ui.SPLIT))
-        st.dataframe(t, hide_index=True, width="stretch")
+
+def show_chart(daily):
+    first, last = daily["trading_date"].iloc[[0, -1]]
+    previous_month = (pd.Timestamp(first) - pd.Timedelta(days=30)).date().isoformat()
+    prices = data.prices(("SPY",), previous_month, last)
+    market_returns = prices.set_index("trading_date")["adj_close"].pct_change(fill_method=None)
+    market_returns = market_returns.reindex(daily["trading_date"]).dropna()
+    start = (pd.Timestamp(first) - pd.Timedelta(days=1)).date().isoformat()
+    fig = go.Figure()
+    for dates, returns, name, color in (
+        (daily["trading_date"], daily["net_ret"], "Strategy after costs", ui.ACCENT),
+        (market_returns.index, market_returns, "S&P 500", ui.MUTED),
+    ):
+        if not returns.empty:
+            fig.add_scatter(x=[start, *dates], y=[1.0, *(1 + returns).cumprod()], name=name,
+                            line=dict(color=color, width=2), hovertemplate="$%{y:.2f}<extra>%{fullData.name}</extra>")
+    fig.update_layout(yaxis_tickprefix="$", yaxis_tickformat=".2f", legend=dict(y=1.02, yanchor="bottom"))
+    ui.chart(fig, 380, "How $1 would have grown", f"{first} to {last}")

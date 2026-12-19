@@ -1,5 +1,6 @@
 """Data sources: SEC filings, news, factors, prices; coverage, known gaps and data quality."""
 
+import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
@@ -13,25 +14,34 @@ LINK = {"validated": "Matched to the company", "ambiguous": "Unclear match", "un
 
 
 def render():
-    ui.header("Data sources", "Where the data comes from, how much of it there is, and where it is missing.")
-    ui.how_to_read(
-        "Every news item is checked to see whether it is really about the company it was filed under. Only "
-        "<b>matched</b> items are scored. Missing data is reported here and is never filled in with made-up values.")
+    ui.header("Data coverage", "Where the data comes from, how much of it there is, and where it is missing.")
     r = data.readiness()
     fs = data.filings_summary()
     nc = data.news_coverage()
     ff = data.factors_summary()
     reddit = data.reddit_files()
-    c = st.columns(5)
-    ui.kpi(c[0], "SEC filings", f"{int(fs.n.sum()):,}", f"incl. {int(fs.earnings_8k.sum()):,} earnings announcements (8-K)",
-           lead=True)
-    ui.kpi(c[1], "News items", f"{int(nc.n.sum()):,}", f"{int(nc[nc.link_status == 'validated'].n.sum()):,} matched to their company")
-    ui.kpi(c[2], "Texts with mood scores", f"{r.gold_rows:,}" if r.gold_final else "processing",
-           "final" if r.gold_final else f"{(r.scored_so_far or 0):,} so far")
-    ui.kpi(c[3], "Market factor data", f"{int(ff.n_days[0]):,} days", f"{ff['first_date'][0]} to {ff['last_date'][0]}")
-    ui.kpi(c[4], "Not available", "Reddit · transcripts",
-           ("Reddit access pending" if reddit == 0 else f"{reddit} Reddit files") + "<br>transcripts: no licensed source",
-           small=True)
+    dates = data.overview_dates(r.gold_final, r.backtest_final)
+    matched = int(nc.loc[nc["link_status"] == "validated", "n"].sum())
+    c = st.columns(3)
+    ui.kpi(c[0], "Headlines matched to a company", f"{matched:,}", "Eligible for headline scoring", lead=True)
+    ui.kpi(c[1], "SEC filings", f"{int(fs.n.sum()):,}", "Annual, quarterly and event filings")
+    ui.kpi(c[2], "Text records scored", f"{r.gold_rows:,}" if r.gold_final and r.gold_rows is not None else "—",
+           "Includes headlines, summaries and sections of filings")
+
+    st.subheader("Sources and coverage dates")
+    rows = [
+        ("Daily prices", "Yahoo Finance", ui.display_date(dates["prices"]), "Historical comparison and simulations"),
+        ("Company filings", "SEC EDGAR", ui.display_date(dates["filings"]), "Financial disclosures and earnings releases"),
+        ("Matched headlines", "Finnhub, Yahoo Finance, FNSPID and Ashraq", ui.display_date(dates["headlines"]),
+         "News tone and publisher summaries where available"),
+        ("Reference factor returns", "Kenneth French Data Library", ui.display_date(ff["last_date"].iloc[0]),
+         "Adjusting returns for common drivers of stock performance"),
+        ("Reddit", "Reddit", "No research data" if not reddit else "Snapshots only", "Outside this study"),
+        ("Earnings-call transcripts", "Licensed provider required", "Unavailable", "Earnings releases are used as a proxy"),
+    ]
+    st.dataframe(pd.DataFrame(rows, columns=["Dataset", "Source", "Latest date", "Used for"]),
+                 hide_index=True, width="stretch")
+    st.caption("The headline count includes records matched to one of the 30 companies. Coverage varies by company and year.")
 
     st.subheader("SEC filings")
     a, b = st.columns(2)
@@ -39,7 +49,7 @@ def render():
         piv = fs.groupby(["yr", "form"]).n.sum().reset_index()
         fig = px.bar(piv, x="yr", y="n", color="form", color_discrete_sequence=ui.SERIES)
         fig.update_layout(xaxis_title="", yaxis_title="filings", hovermode="x unified", legend_title_text="")
-        ui.chart(fig, 340, "Filings per year, by form", "10-K annual · 10-Q quarterly · 8-K event reports")
+        ui.chart(fig, 340, "Filings per year", "10-K annual · 10-Q quarterly · 8-K event reports")
     with b:
         sc = data.section_coverage()
         rate = (sc.assign(found=(sc.status == "found") * sc.n).groupby(["ticker", "form", "section"])
@@ -69,7 +79,11 @@ def render():
         ui.chart(fig, 420, "News items per year", "All sources combined, by whether they matched the company")
     with b:
         nt = data.news_by_ticker_year()
-        heat = nt.pivot(index="ticker", columns="yr", values="n").reindex(data.universe().ticker).fillna(0)
+        years = [str(y) for y in range(int(data.CFG.universe.research_period.start_date[:4]),
+                                        int(data.CFG.universe.extended_period.end_date[:4]) + 1)]
+        heat = nt.pivot(index="ticker", columns="yr", values="n").reindex(
+            index=data.universe().ticker, columns=years
+        ).fillna(0)
         fig = px.imshow(heat, color_continuous_scale=[[0, "#F6F7F9"], [0.05, "#DCE5F1"], [1, ui.ACCENT]],
                         aspect="auto", text_auto=True)
         fig.update_layout(coloraxis_showscale=False, hovermode="closest")
@@ -79,17 +93,12 @@ def render():
         ui.chart(fig, 640, "Matched headlines per company and year", "0 = no news available for that company and year")
     ui.unavailable("Known news gap",
                    "News for 2019–2023 comes from free archives (Ashraq, FNSPID), and 11 of the 30 companies have none "
-                   "after 2020. No free news source covers January 2024 to November 2025. From 3 December 2025, news "
-                   "comes from Finnhub and Yahoo Finance and is added every day.")
+                    "after 2020 in the archive. Coverage is sparse in January 2024 and absent from February 2024 "
+                   "through November 2025 in the stored data. From December 2025, Finnhub and Yahoo Finance "
+                   "provide recent news when updates succeed.")
 
-    st.subheader("Other sources")
-    st.markdown(
-        f"- **Reddit:** {'not available yet. The access request to Reddit was sent on 28 November 2026 and is waiting for approval.' if reddit == 0 else f'{reddit} snapshot files.'}\n"
-        "- **Earnings-call transcripts:** not used, because no source with clear licence terms was found. The earnings "
-        "press release (8-K, Item 2.02) is used instead and is labelled as such.\n"
-        f"- **Market factors (Fama–French):** {int(ff.n_days[0]):,} days, {ff['first_date'][0]} to {ff['last_date'][0]}, "
-        f"{int(ff.null_rows[0])} incomplete rows. Source: Kenneth R. French Data Library, which is published about two "
-        "months behind.")
+    st.caption("Reference factors can lag prices and news. The backtest’s factor test uses the trading "
+               "sessions for which both strategy returns and factor data are available.")
 
     st.subheader("Price data quality")
     pqual = data.price_quality()
