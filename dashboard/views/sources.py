@@ -7,10 +7,33 @@ import streamlit as st
 
 import data
 import ui
+from views import discussion
 
 SOURCE = {"ashraq": "Ashraq archive", "fnspid": "FNSPID archive", "fnspid_nasdaq": "FNSPID NASDAQ file",
           "finnhub": "Finnhub", "yahoo_rss": "Yahoo Finance RSS"}
 LINK = {"validated": "Matched to the company", "ambiguous": "Unclear match", "unrelated": "Not about the company"}
+
+
+def reddit_coverage():
+    snapshots = []
+    for table in sorted(discussion.PILOT_DIR.glob("*_tone.csv")):
+        if not table.with_name(f"{table.stem}_summary.json").is_file():
+            continue
+        try:
+            rows = pd.read_csv(table, usecols=["publication_date", "record_type", "scored"])
+        except (OSError, ValueError):
+            continue
+        scored = rows[rows["scored"] > 0]
+        if scored.empty:
+            continue
+        totals = scored.groupby("record_type")["scored"].sum()
+        snapshots.append({
+            "First scored date": scored["publication_date"].min(),
+            "Latest scored date": scored["publication_date"].max(),
+            "Posts scored": int(totals.get("posts", 0)),
+            "Sampled comments scored": int(totals.get("comments", 0)),
+        })
+    return sorted(snapshots, key=lambda row: row["Latest scored date"], reverse=True)
 
 
 def render():
@@ -19,7 +42,7 @@ def render():
     fs = data.filings_summary()
     nc = data.news_coverage()
     ff = data.factors_summary()
-    reddit = data.reddit_files()
+    reddit = reddit_coverage()
     dates = data.overview_dates(r.gold_final, r.backtest_final)
     matched = int(nc.loc[nc["link_status"] == "validated", "n"].sum())
     c = st.columns(3)
@@ -36,12 +59,25 @@ def render():
          "News tone and publisher summaries where available"),
         ("Reference factor returns", "Kenneth French Data Library", ui.display_date(ff["last_date"].iloc[0]),
          "Adjusting returns for common drivers of stock performance"),
-        ("Reddit", "Reddit", "No research data" if not reddit else "Snapshots only", "Outside this study"),
+        ("Reddit posts and sampled comments", "Arctic Shift",
+         ui.display_date(reddit[0]["Latest scored date"]) + " (UTC)" if reddit else "Unavailable",
+         "Exploratory sentiment by company and date"),
         ("Earnings-call transcripts", "Licensed provider required", "Unavailable", "Earnings releases are used as a proxy"),
     ]
     st.dataframe(pd.DataFrame(rows, columns=["Dataset", "Source", "Latest date", "Used for"]),
                  hide_index=True, width="stretch")
     st.caption("The headline count includes records matched to one of the 30 companies. Coverage varies by company and year.")
+
+    if reddit:
+        with st.expander("Reddit sample coverage"):
+            coverage = pd.DataFrame(reddit)
+            for column in ("First scored date", "Latest scored date"):
+                coverage[column] = coverage[column].map(ui.display_date)
+            st.dataframe(coverage, hide_index=True, width="stretch")
+            st.caption("Dates are UTC and reflect scored publications in each snapshot. "
+                       "FinBERT scores posts and sampled comments from r/wallstreetbets, r/stocks, and r/investing. "
+                       "The main backtest uses market, news, and filing data.")
+            st.markdown("[View Reddit discussion and daily scores](/discussion)")
 
     st.subheader("SEC filings")
     a, b = st.columns(2)

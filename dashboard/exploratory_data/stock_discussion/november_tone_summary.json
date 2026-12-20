@@ -1,0 +1,34 @@
+{
+  "mode": "november",
+  "utc_start_inclusive": "2026-11-01",
+  "cutoff_utc_exclusive": "2026-11-15T00:00:00+00:00",
+  "by_community": {
+    "wallstreetbets": {
+      "posts_scanned": 4737,
+      "posts_scored": 709,
+      "comments_scanned": 648,
+      "comments_scored": 61,
+      "comment_threads": 12
+    },
+    "stocks": {
+      "posts_scanned": 1016,
+      "posts_scored": 111,
+      "comments_scanned": 790,
+      "comments_scored": 71,
+      "comment_threads": 12
+    },
+    "investing": {
+      "posts_scanned": 340,
+      "posts_scored": 32,
+      "comments_scanned": 647,
+      "comments_scored": 99,
+      "comment_threads": 12
+    }
+  },
+  "model": "ProsusAI/finbert",
+  "model_revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+  "input": "Post title and body, or comment body, truncated to 512 tokens.",
+  "comment_sample": "Up to six single-stock threads per subreddit per week. Comments require a direct stock mention.",
+  "complete_for_requested_window": true,
+  "post_dates_without_archive_records_utc": []
+}

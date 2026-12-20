@@ -9,7 +9,7 @@ import pytest
 
 st_testing = pytest.importorskip("streamlit.testing.v1")
 ROOT = Path(__file__).resolve().parents[2]
-PAGES = ["overview", "market", "sentiment", "signals", "backtest", "sources", "reports"]
+PAGES = ["overview", "market", "sentiment", "signals", "backtest", "sources", "discussion", "reports"]
 
 SCRIPT = """
 import sys

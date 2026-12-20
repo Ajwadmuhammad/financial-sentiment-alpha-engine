@@ -1,0 +1,2521 @@
+publication_date,ticker,company_name,record_type,subreddit,positive,neutral,negative,scored
+2026-11-01,AAPL,Apple Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-01,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-01,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-01,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-01,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-01,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-01,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-01,MSFT,Microsoft Corporation,posts,investing,0,1,0,1
+2026-11-01,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-01,MSFT,Microsoft Corporation,comments,investing,0,1,0,1
+2026-11-01,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-01,NVDA,NVIDIA Corporation,posts,stocks,0,0,0,0
+2026-11-01,NVDA,NVIDIA Corporation,posts,investing,0,0,1,1
+2026-11-01,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-01,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-01,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-01,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-01,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-01,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-01,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-01,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-01,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-01,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-01,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-01,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-01,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-01,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-01,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-01,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-01,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-01,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-01,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-01,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-01,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-01,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-01,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-01,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-01,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-01,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-01,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-01,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-01,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-01,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-01,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-01,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-01,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-01,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-01,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-01,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-01,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-01,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-01,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-01,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,4,2,6
+2026-11-01,GOOGL,Alphabet Inc.,posts,stocks,0,0,1,1
+2026-11-01,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-01,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-01,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-01,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-01,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-01,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-01,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-01,MU,"Micron Technology, Inc.",comments,investing,1,0,0,1
+2026-11-01,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-01,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-01,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-01,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-01,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-01,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,2,0,2
+2026-11-01,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-01,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-01,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-01,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-01,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-01,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-01,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-01,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-01,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-01,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-01,INTC,Intel Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-01,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-01,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-01,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-01,INTC,Intel Corporation,comments,investing,0,0,1,1
+2026-11-01,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-01,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-01,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-01,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-01,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-01,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-01,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-01,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-01,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-01,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-01,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-01,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-01,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-01,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-01,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-01,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-01,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-01,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-01,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-01,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-01,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-01,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-01,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-01,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-01,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-01,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-01,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-01,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-01,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-01,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-01,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-01,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-01,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-01,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-01,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-01,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-01,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-01,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-01,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-01,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-01,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-01,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-01,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-01,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-01,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-01,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-01,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-01,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-01,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-01,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-01,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-01,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-01,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-01,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-01,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-01,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-01,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-01,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-01,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-01,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-01,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-01,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-01,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-01,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-01,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-01,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-01,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-01,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-01,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-01,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-02,AAPL,Apple Inc.,posts,wallstreetbets,0,2,1,3
+2026-11-02,AAPL,Apple Inc.,posts,stocks,0,1,2,3
+2026-11-02,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-02,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-02,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-02,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-02,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-02,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-02,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-02,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-02,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-02,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-02,NVDA,NVIDIA Corporation,posts,stocks,0,0,0,0
+2026-11-02,NVDA,NVIDIA Corporation,posts,investing,0,0,0,0
+2026-11-02,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-02,NVDA,NVIDIA Corporation,comments,stocks,0,1,0,1
+2026-11-02,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-02,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-02,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-02,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-02,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-02,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-02,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-02,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,1,0,0,1
+2026-11-02,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-02,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-02,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-02,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-02,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-02,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-02,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-02,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-02,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-02,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-02,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-02,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-02,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-02,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-02,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-02,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-02,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,3,0,3
+2026-11-02,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-02,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-02,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-02,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-02,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-02,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-02,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-02,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-02,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-02,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-02,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-02,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-02,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-02,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-02,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,3,0,3
+2026-11-02,GOOGL,Alphabet Inc.,posts,stocks,0,1,1,2
+2026-11-02,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-02,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-02,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-02,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-02,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-02,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-02,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-02,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-02,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-02,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-02,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-02,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-02,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-02,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-02,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,1,2,0,3
+2026-11-02,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,1,0,1
+2026-11-02,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-02,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,5,2,7
+2026-11-02,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-02,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-02,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-02,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-02,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-02,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-02,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-02,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-02,INTC,Intel Corporation,posts,wallstreetbets,0,1,1,2
+2026-11-02,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-02,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-02,INTC,Intel Corporation,comments,wallstreetbets,0,3,0,3
+2026-11-02,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-02,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-02,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-02,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-02,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-02,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-02,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-02,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-02,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-02,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-02,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-02,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-02,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-02,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-02,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-02,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-02,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-02,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-02,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-02,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-02,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-02,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-02,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-02,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-02,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-02,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-02,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-02,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-02,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-02,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-02,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-02,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-02,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-02,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-02,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-02,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-02,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-02,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-02,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-02,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-02,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-02,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-02,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-02,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-02,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-02,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-02,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-02,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-02,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-02,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-02,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-02,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-02,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-02,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-02,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-02,ORCL,Oracle Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-02,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-02,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-02,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-02,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-02,ORCL,Oracle Corporation,comments,investing,0,1,0,1
+2026-11-02,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-02,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-02,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-02,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-02,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-02,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-02,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-02,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-02,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-02,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-02,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-02,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-03,AAPL,Apple Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-03,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-03,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-03,AAPL,Apple Inc.,comments,wallstreetbets,0,3,0,3
+2026-11-03,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-03,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-03,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-03,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-03,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-03,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-03,MSFT,Microsoft Corporation,comments,stocks,0,1,0,1
+2026-11-03,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-03,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,2,0,2
+2026-11-03,NVDA,NVIDIA Corporation,posts,stocks,0,0,0,0
+2026-11-03,NVDA,NVIDIA Corporation,posts,investing,0,1,0,1
+2026-11-03,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,2,1,3
+2026-11-03,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-03,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-03,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,1,0,1
+2026-11-03,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-03,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-03,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-03,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-03,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-03,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,1,1
+2026-11-03,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-03,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-03,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-03,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-03,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-03,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-03,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-03,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-03,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-03,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-03,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-03,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-03,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-03,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-03,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-03,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-03,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-03,TSLA,"Tesla, Inc.",posts,wallstreetbets,1,0,0,1
+2026-11-03,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-03,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-03,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,1,0,1
+2026-11-03,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-03,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-03,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-03,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-03,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-03,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-03,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-03,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-03,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-03,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-03,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-03,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-03,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-03,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-03,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,3,2,5
+2026-11-03,GOOGL,Alphabet Inc.,posts,stocks,0,2,2,4
+2026-11-03,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-03,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,GOOGL,Alphabet Inc.,comments,stocks,0,13,1,14
+2026-11-03,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-03,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-03,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-03,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-03,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-03,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-03,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-03,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-03,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-03,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-03,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-03,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-03,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-03,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,3,1,0,4
+2026-11-03,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-03,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-03,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,3,5,8
+2026-11-03,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-03,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-03,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-03,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-03,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-03,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-03,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-03,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-03,INTC,Intel Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-03,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-03,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-03,INTC,Intel Corporation,comments,wallstreetbets,1,1,2,4
+2026-11-03,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-03,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-03,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-03,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-03,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-03,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-03,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-03,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-03,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-03,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-03,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-03,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-03,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-03,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-03,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-03,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-03,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-03,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-03,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-03,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-03,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-03,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-03,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-03,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-03,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-03,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-03,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-03,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-03,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-03,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-03,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-03,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-03,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-03,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-03,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-03,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-03,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-03,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-03,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-03,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-03,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-03,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-03,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-03,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-03,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-03,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-03,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-03,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-03,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-03,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-03,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-03,PFE,Pfizer Inc.,posts,wallstreetbets,1,0,0,1
+2026-11-03,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-03,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-03,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-03,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-03,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-03,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-03,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-03,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-03,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-03,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-03,ORCL,Oracle Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-03,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-03,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-03,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-03,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-03,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-03,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-03,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-03,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-03,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-03,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-03,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-03,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-03,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-03,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-03,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-03,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-03,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-04,AAPL,Apple Inc.,posts,wallstreetbets,1,0,0,1
+2026-11-04,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-04,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-04,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-04,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-04,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-04,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-04,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-04,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-04,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-04,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,0,1,1
+2026-11-04,NVDA,NVIDIA Corporation,posts,stocks,0,0,0,0
+2026-11-04,NVDA,NVIDIA Corporation,posts,investing,0,0,0,0
+2026-11-04,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-04,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-04,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-04,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-04,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-04,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-04,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-04,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-04,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,4,0,4
+2026-11-04,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-04,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-04,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-04,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-04,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-04,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-04,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-04,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-04,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-04,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-04,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-04,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-04,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-04,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-04,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-04,TSLA,"Tesla, Inc.",posts,wallstreetbets,1,1,1,3
+2026-11-04,TSLA,"Tesla, Inc.",posts,stocks,0,0,2,2
+2026-11-04,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-04,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-04,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-04,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-04,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-04,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-04,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-04,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-04,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-04,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-04,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-04,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-04,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-04,GOOGL,Alphabet Inc.,posts,wallstreetbets,1,5,0,6
+2026-11-04,GOOGL,Alphabet Inc.,posts,stocks,0,1,1,2
+2026-11-04,GOOGL,Alphabet Inc.,posts,investing,1,0,0,1
+2026-11-04,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,GOOGL,Alphabet Inc.,comments,stocks,0,1,0,1
+2026-11-04,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-04,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-04,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-04,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-04,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-04,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-04,BAC,Bank of America Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-04,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-04,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-04,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-04,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-04,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-04,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,1,0,1
+2026-11-04,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-04,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-04,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-04,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-04,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-04,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-04,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-04,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-04,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-04,INTC,Intel Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-04,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-04,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-04,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-04,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-04,C,Citigroup Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-04,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-04,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-04,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-04,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-04,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-04,T,AT&T Inc.,posts,stocks,0,1,0,1
+2026-11-04,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-04,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-04,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-04,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-04,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-04,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-04,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-04,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-04,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-04,V,Visa Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-04,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-04,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-04,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-04,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-04,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-04,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-04,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-04,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-04,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-04,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-04,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-04,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-04,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-04,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-04,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-04,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-04,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-04,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-04,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-04,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-04,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-04,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-04,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-04,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-04,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-04,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-04,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-04,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-04,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-04,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-04,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-04,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-04,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-04,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-04,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-04,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-04,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-04,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-04,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-04,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-04,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-04,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-04,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-04,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-04,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-04,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-04,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-04,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-04,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-04,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-04,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-04,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-04,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-04,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,1,1
+2026-11-04,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-04,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-04,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-04,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-04,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-05,AAPL,Apple Inc.,posts,wallstreetbets,0,2,1,3
+2026-11-05,AAPL,Apple Inc.,posts,stocks,0,0,1,1
+2026-11-05,AAPL,Apple Inc.,posts,investing,0,1,0,1
+2026-11-05,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-05,AAPL,Apple Inc.,comments,investing,0,3,0,3
+2026-11-05,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-05,MSFT,Microsoft Corporation,posts,stocks,0,0,1,1
+2026-11-05,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-05,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,MSFT,Microsoft Corporation,comments,stocks,0,4,2,6
+2026-11-05,MSFT,Microsoft Corporation,comments,investing,0,1,0,1
+2026-11-05,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,6,1,7
+2026-11-05,NVDA,NVIDIA Corporation,posts,stocks,0,2,1,3
+2026-11-05,NVDA,NVIDIA Corporation,posts,investing,0,0,0,0
+2026-11-05,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-05,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-05,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-05,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-05,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-05,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-05,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-05,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-05,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-05,AMZN,"Amazon.com, Inc.",posts,stocks,0,1,0,1
+2026-11-05,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-05,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-05,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-05,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-05,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-05,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-05,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-05,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-05,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-05,JNJ,Johnson & Johnson,posts,stocks,0,0,1,1
+2026-11-05,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-05,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-05,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-05,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-05,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,3,1,4
+2026-11-05,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-05,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-05,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-05,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-05,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-05,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-05,META,"Meta Platforms, Inc.",posts,investing,0,1,0,1
+2026-11-05,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-05,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-05,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-05,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-05,NFLX,"Netflix, Inc.",posts,investing,1,0,0,1
+2026-11-05,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,1,0,1
+2026-11-05,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-05,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-05,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,1,1,2
+2026-11-05,GOOGL,Alphabet Inc.,posts,stocks,0,2,0,2
+2026-11-05,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-05,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-05,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-05,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-05,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-05,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-05,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-05,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-05,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-05,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-05,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-05,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-05,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-05,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,1,1,0,2
+2026-11-05,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,1,0,1
+2026-11-05,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-05,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-05,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-05,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-05,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-05,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-05,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-05,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-05,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-05,INTC,Intel Corporation,posts,wallstreetbets,0,3,0,3
+2026-11-05,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-05,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-05,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-05,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-05,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-05,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-05,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-05,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-05,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-05,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-05,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-05,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-05,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-05,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-05,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-05,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-05,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-05,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-05,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-05,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-05,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-05,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-05,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-05,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-05,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-05,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-05,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-05,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-05,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-05,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-05,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-05,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-05,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-05,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-05,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-05,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-05,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,1,1
+2026-11-05,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-05,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-05,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-05,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-05,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-05,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-05,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-05,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-05,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-05,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-05,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-05,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-05,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-05,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-05,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-05,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-05,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-05,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-05,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-05,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-05,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-05,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-05,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-05,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-05,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-05,ORCL,Oracle Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-05,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-05,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-05,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-05,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-05,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-05,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-05,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-05,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-05,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-05,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-05,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-05,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-05,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-05,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-05,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-05,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-05,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-06,AAPL,Apple Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-06,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-06,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-06,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-06,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-06,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-06,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-06,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-06,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-06,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,2,0,2
+2026-11-06,NVDA,NVIDIA Corporation,posts,stocks,0,2,0,2
+2026-11-06,NVDA,NVIDIA Corporation,posts,investing,0,0,1,1
+2026-11-06,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,NVDA,NVIDIA Corporation,comments,stocks,1,2,4,7
+2026-11-06,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-06,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-06,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-06,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-06,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-06,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-06,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-06,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-06,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-06,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-06,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-06,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-06,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-06,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-06,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-06,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-06,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-06,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-06,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-06,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-06,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-06,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-06,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-06,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,4,1,5
+2026-11-06,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-06,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-06,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,TSLA,"Tesla, Inc.",comments,stocks,1,1,0,2
+2026-11-06,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-06,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-06,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-06,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-06,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-06,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-06,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-06,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-06,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-06,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-06,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-06,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,2,0,2
+2026-11-06,GOOGL,Alphabet Inc.,posts,stocks,1,1,0,2
+2026-11-06,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-06,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,GOOGL,Alphabet Inc.,comments,stocks,0,2,0,2
+2026-11-06,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-06,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-06,MU,"Micron Technology, Inc.",posts,stocks,0,0,1,1
+2026-11-06,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-06,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,MU,"Micron Technology, Inc.",comments,stocks,0,1,0,1
+2026-11-06,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-06,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-06,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-06,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-06,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-06,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-06,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-06,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-06,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-06,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-06,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-06,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-06,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-06,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-06,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-06,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-06,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-06,INTC,Intel Corporation,posts,wallstreetbets,0,0,1,1
+2026-11-06,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-06,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-06,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-06,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-06,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-06,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-06,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-06,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-06,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-06,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-06,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-06,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-06,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-06,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-06,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-06,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-06,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-06,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-06,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-06,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-06,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-06,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-06,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-06,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-06,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-06,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-06,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-06,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-06,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-06,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-06,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-06,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-06,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-06,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-06,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-06,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-06,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-06,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-06,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-06,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-06,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-06,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-06,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-06,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-06,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-06,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-06,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-06,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-06,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-06,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-06,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-06,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-06,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-06,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-06,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-06,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-06,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-06,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-06,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-06,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-06,ORCL,Oracle Corporation,comments,stocks,0,3,2,5
+2026-11-06,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-06,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-06,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-06,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-06,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-06,WMT,Walmart Inc.,comments,stocks,0,1,0,1
+2026-11-06,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-06,DIS,The Walt Disney Company,posts,wallstreetbets,0,1,0,1
+2026-11-06,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-06,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-06,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-06,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-06,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-07,AAPL,Apple Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-07,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-07,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-07,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-07,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-07,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-07,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-07,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-07,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-07,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-07,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,10,2,12
+2026-11-07,NVDA,NVIDIA Corporation,posts,stocks,0,1,0,1
+2026-11-07,NVDA,NVIDIA Corporation,posts,investing,0,1,0,1
+2026-11-07,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,NVDA,NVIDIA Corporation,comments,stocks,0,5,0,5
+2026-11-07,NVDA,NVIDIA Corporation,comments,investing,0,0,1,1
+2026-11-07,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-07,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-07,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-07,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-07,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-07,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-07,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-07,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-07,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-07,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-07,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-07,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-07,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-07,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-07,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-07,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-07,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-07,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-07,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-07,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-07,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-07,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-07,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-07,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,TSLA,"Tesla, Inc.",comments,stocks,0,2,0,2
+2026-11-07,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-07,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-07,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-07,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-07,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-07,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-07,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-07,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-07,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-07,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,2,0,2
+2026-11-07,GOOGL,Alphabet Inc.,posts,stocks,0,1,0,1
+2026-11-07,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-07,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-07,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-07,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-07,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-07,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-07,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-07,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-07,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-07,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-07,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-07,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-07,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-07,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-07,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-07,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-07,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-07,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-07,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-07,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-07,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-07,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-07,INTC,Intel Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-07,INTC,Intel Corporation,posts,stocks,0,0,1,1
+2026-11-07,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-07,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,INTC,Intel Corporation,comments,stocks,0,1,0,1
+2026-11-07,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-07,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-07,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-07,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-07,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-07,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-07,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-07,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-07,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-07,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-07,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-07,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-07,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-07,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-07,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-07,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-07,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-07,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-07,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-07,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-07,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-07,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-07,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-07,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-07,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-07,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-07,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-07,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-07,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-07,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-07,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-07,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-07,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-07,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-07,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-07,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-07,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-07,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-07,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-07,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-07,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-07,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-07,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-07,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-07,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-07,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-07,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-07,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-07,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-07,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-07,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-07,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-07,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-07,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-07,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-07,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-07,ORCL,Oracle Corporation,comments,stocks,0,1,0,1
+2026-11-07,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-07,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-07,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-07,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-07,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-07,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-07,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-07,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-07,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-07,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-07,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-07,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-07,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-08,AAPL,Apple Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-08,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-08,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-08,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-08,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-08,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-08,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-08,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-08,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-08,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,14,4,18
+2026-11-08,NVDA,NVIDIA Corporation,posts,stocks,0,2,2,4
+2026-11-08,NVDA,NVIDIA Corporation,posts,investing,0,0,1,1
+2026-11-08,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-08,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-08,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-08,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-08,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-08,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-08,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-08,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-08,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-08,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-08,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-08,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-08,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-08,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-08,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-08,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-08,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-08,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-08,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-08,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-08,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-08,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-08,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-08,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-08,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-08,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-08,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-08,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-08,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-08,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-08,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-08,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-08,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-08,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-08,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-08,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,1,1,2
+2026-11-08,GOOGL,Alphabet Inc.,posts,stocks,0,0,0,0
+2026-11-08,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-08,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-08,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-08,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-08,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-08,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-08,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-08,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-08,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-08,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-08,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-08,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-08,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-08,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-08,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-08,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-08,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-08,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-08,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-08,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-08,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-08,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-08,INTC,Intel Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-08,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-08,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-08,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,INTC,Intel Corporation,comments,stocks,0,1,0,1
+2026-11-08,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-08,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-08,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-08,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-08,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-08,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-08,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-08,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-08,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-08,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-08,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-08,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-08,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-08,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-08,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-08,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-08,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-08,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-08,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-08,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-08,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-08,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-08,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-08,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-08,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-08,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-08,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-08,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-08,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-08,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-08,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-08,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-08,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-08,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-08,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-08,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-08,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-08,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-08,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-08,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-08,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-08,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-08,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-08,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-08,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-08,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-08,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-08,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-08,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-08,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-08,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-08,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-08,ORCL,Oracle Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-08,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-08,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-08,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-08,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-08,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-08,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-08,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-08,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-08,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-08,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-08,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-08,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-08,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-08,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-08,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-08,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-08,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-09,AAPL,Apple Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,AAPL,Apple Inc.,posts,stocks,0,0,1,1
+2026-11-09,AAPL,Apple Inc.,posts,investing,0,1,0,1
+2026-11-09,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-09,AAPL,Apple Inc.,comments,investing,0,7,1,8
+2026-11-09,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-09,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-09,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-09,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-09,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-09,NVDA,NVIDIA Corporation,posts,wallstreetbets,2,41,12,55
+2026-11-09,NVDA,NVIDIA Corporation,posts,stocks,0,3,2,5
+2026-11-09,NVDA,NVIDIA Corporation,posts,investing,0,0,0,0
+2026-11-09,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,NVDA,NVIDIA Corporation,comments,stocks,0,2,0,2
+2026-11-09,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-09,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-09,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-09,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-09,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-09,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-09,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-09,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-09,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-09,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-09,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-09,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-09,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-09,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-09,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-09,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-09,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-09,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-09,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-09,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-09,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-09,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-09,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-09,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-09,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,TSLA,"Tesla, Inc.",comments,stocks,0,1,0,1
+2026-11-09,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-09,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-09,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-09,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-09,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-09,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,NFLX,"Netflix, Inc.",posts,stocks,0,1,0,1
+2026-11-09,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-09,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-09,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-09,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-09,GOOGL,Alphabet Inc.,posts,stocks,0,1,0,1
+2026-11-09,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-09,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-09,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-09,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,MU,"Micron Technology, Inc.",posts,stocks,0,1,0,1
+2026-11-09,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-09,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-09,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-09,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-09,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-09,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-09,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-09,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-09,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-09,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-09,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-09,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-09,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-09,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-09,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-09,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-09,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-09,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-09,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-09,INTC,Intel Corporation,posts,wallstreetbets,1,0,0,1
+2026-11-09,INTC,Intel Corporation,posts,stocks,0,1,0,1
+2026-11-09,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-09,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,INTC,Intel Corporation,comments,stocks,0,1,0,1
+2026-11-09,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-09,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-09,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-09,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-09,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-09,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-09,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-09,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-09,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-09,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-09,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-09,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-09,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-09,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-09,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-09,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-09,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-09,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-09,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-09,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-09,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-09,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-09,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-09,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-09,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-09,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-09,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-09,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-09,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-09,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-09,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-09,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-09,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-09,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-09,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-09,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-09,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-09,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-09,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-09,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-09,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-09,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-09,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-09,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-09,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-09,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-09,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-09,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-09,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-09,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-09,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-09,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-09,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-09,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-09,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-09,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-09,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-09,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-09,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-09,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-09,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-09,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-09,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-09,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-09,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-09,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-09,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-09,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-09,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-09,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-09,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-10,AAPL,Apple Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-10,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-10,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-10,AAPL,Apple Inc.,comments,investing,0,1,0,1
+2026-11-10,MSFT,Microsoft Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-10,MSFT,Microsoft Corporation,posts,stocks,0,0,1,1
+2026-11-10,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-10,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-10,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-10,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-10,NVDA,NVIDIA Corporation,posts,wallstreetbets,3,32,11,46
+2026-11-10,NVDA,NVIDIA Corporation,posts,stocks,0,0,3,3
+2026-11-10,NVDA,NVIDIA Corporation,posts,investing,0,1,0,1
+2026-11-10,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,16,10,26
+2026-11-10,NVDA,NVIDIA Corporation,comments,stocks,0,1,0,1
+2026-11-10,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-10,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-10,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-10,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-10,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-10,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-10,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-10,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-10,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-10,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-10,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-10,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-10,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-10,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-10,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-10,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-10,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-10,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-10,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-10,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-10,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-10,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-10,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-10,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-10,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-10,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-10,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-10,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,1,1
+2026-11-10,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-10,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-10,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-10,META,"Meta Platforms, Inc.",posts,stocks,0,1,0,1
+2026-11-10,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-10,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-10,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-10,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-10,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-10,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-10,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-10,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-10,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,4,0,4
+2026-11-10,GOOGL,Alphabet Inc.,posts,stocks,0,0,0,0
+2026-11-10,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-10,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-10,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-10,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-10,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-10,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-10,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-10,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-10,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-10,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-10,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-10,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-10,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-10,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-10,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,1,1,1,3
+2026-11-10,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-10,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-10,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-10,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-10,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-10,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-10,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-10,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-10,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-10,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-10,INTC,Intel Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-10,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-10,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-10,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-10,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-10,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-10,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-10,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-10,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-10,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-10,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-10,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-10,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-10,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-10,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-10,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-10,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-10,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-10,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-10,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-10,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-10,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-10,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-10,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-10,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-10,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-10,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-10,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-10,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-10,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-10,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-10,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-10,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-10,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-10,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-10,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-10,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-10,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-10,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-10,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-10,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-10,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-10,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-10,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-10,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-10,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-10,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-10,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-10,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-10,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-10,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-10,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-10,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-10,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-10,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-10,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-10,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-10,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-10,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-10,ORCL,Oracle Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-10,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-10,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-10,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-10,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-10,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-10,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-10,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-10,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-10,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-10,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-10,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-10,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-10,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-10,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-10,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-10,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-10,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-11,AAPL,Apple Inc.,posts,wallstreetbets,0,4,0,4
+2026-11-11,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-11,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-11,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-11,AAPL,Apple Inc.,comments,investing,0,0,0,0
+2026-11-11,MSFT,Microsoft Corporation,posts,wallstreetbets,0,0,1,1
+2026-11-11,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-11,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-11,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-11,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-11,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-11,NVDA,NVIDIA Corporation,posts,wallstreetbets,2,44,32,78
+2026-11-11,NVDA,NVIDIA Corporation,posts,stocks,0,6,7,13
+2026-11-11,NVDA,NVIDIA Corporation,posts,investing,0,0,1,1
+2026-11-11,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,2,2,4
+2026-11-11,NVDA,NVIDIA Corporation,comments,stocks,0,7,2,9
+2026-11-11,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-11,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-11,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-11,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-11,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-11,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-11,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-11,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-11,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-11,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-11,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-11,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-11,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-11,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-11,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-11,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-11,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-11,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-11,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-11,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-11,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-11,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-11,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-11,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-11,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-11,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-11,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-11,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-11,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-11,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-11,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-11,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-11,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-11,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-11,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-11,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-11,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-11,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-11,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-11,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-11,GOOGL,Alphabet Inc.,posts,stocks,0,2,1,3
+2026-11-11,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-11,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-11,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-11,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-11,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-11,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-11,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-11,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-11,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-11,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-11,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-11,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-11,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-11,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-11,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-11,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-11,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-11,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-11,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-11,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-11,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-11,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-11,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-11,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-11,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-11,INTC,Intel Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-11,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-11,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-11,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-11,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-11,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-11,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-11,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-11,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-11,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-11,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-11,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-11,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-11,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-11,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-11,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-11,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-11,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-11,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-11,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-11,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-11,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-11,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-11,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-11,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-11,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-11,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-11,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-11,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-11,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-11,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-11,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-11,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-11,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-11,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-11,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-11,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-11,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-11,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-11,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-11,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-11,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-11,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-11,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-11,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-11,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-11,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-11,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-11,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-11,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-11,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-11,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-11,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-11,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-11,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-11,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-11,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-11,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-11,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-11,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-11,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-11,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-11,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-11,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-11,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-11,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-11,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-11,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-11,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-11,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-11,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-11,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-11,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-11,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-11,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-11,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-11,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-12,AAPL,Apple Inc.,posts,wallstreetbets,0,1,0,1
+2026-11-12,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-12,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-12,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-12,AAPL,Apple Inc.,comments,investing,2,7,0,9
+2026-11-12,MSFT,Microsoft Corporation,posts,wallstreetbets,0,1,3,4
+2026-11-12,MSFT,Microsoft Corporation,posts,stocks,1,0,0,1
+2026-11-12,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-12,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,MSFT,Microsoft Corporation,comments,stocks,1,0,0,1
+2026-11-12,MSFT,Microsoft Corporation,comments,investing,0,3,0,3
+2026-11-12,NVDA,NVIDIA Corporation,posts,wallstreetbets,4,141,56,201
+2026-11-12,NVDA,NVIDIA Corporation,posts,stocks,0,8,8,16
+2026-11-12,NVDA,NVIDIA Corporation,posts,investing,0,8,3,11
+2026-11-12,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,NVDA,NVIDIA Corporation,comments,stocks,1,1,0,2
+2026-11-12,NVDA,NVIDIA Corporation,comments,investing,1,28,8,37
+2026-11-12,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-12,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-12,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-12,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-12,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-12,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-12,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-12,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-12,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-12,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-12,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-12,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-12,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-12,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-12,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-12,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-12,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-12,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-12,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-12,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-12,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-12,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-12,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-12,TSLA,"Tesla, Inc.",posts,stocks,0,1,0,1
+2026-11-12,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-12,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-12,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-12,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-12,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-12,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-12,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-12,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-12,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,1,3,4
+2026-11-12,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-12,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-12,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-12,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-12,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,2,0,2
+2026-11-12,GOOGL,Alphabet Inc.,posts,stocks,0,1,0,1
+2026-11-12,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-12,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-12,GOOGL,Alphabet Inc.,comments,investing,0,1,0,1
+2026-11-12,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-12,MU,"Micron Technology, Inc.",posts,stocks,0,0,1,1
+2026-11-12,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-12,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-12,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-12,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-12,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-12,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-12,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-12,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-12,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,8,0,8
+2026-11-12,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-12,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-12,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,2,0,2
+2026-11-12,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,5,0,5
+2026-11-12,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-12,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-12,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-12,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-12,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-12,BA,The Boeing Company,comments,investing,1,6,0,7
+2026-11-12,INTC,Intel Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-12,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-12,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-12,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-12,INTC,Intel Corporation,comments,investing,1,4,3,8
+2026-11-12,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-12,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-12,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-12,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-12,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-12,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-12,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-12,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-12,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,1,1
+2026-11-12,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-12,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-12,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-12,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-12,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-12,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-12,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-12,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-12,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-12,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-12,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-12,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-12,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-12,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-12,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-12,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-12,CSCO,"Cisco Systems, Inc.",posts,stocks,0,1,0,1
+2026-11-12,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-12,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-12,CSCO,"Cisco Systems, Inc.",comments,investing,0,5,1,6
+2026-11-12,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-12,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-12,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-12,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-12,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-12,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-12,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-12,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-12,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-12,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-12,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-12,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-12,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-12,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-12,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-12,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-12,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-12,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-12,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-12,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-12,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-12,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-12,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-12,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-12,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-12,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-12,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-12,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-12,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-12,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-12,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-12,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-12,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-12,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-12,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-12,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-12,DIS,The Walt Disney Company,posts,stocks,0,0,1,1
+2026-11-12,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-12,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-12,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-12,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-13,AAPL,Apple Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-13,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-13,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-13,AAPL,Apple Inc.,comments,investing,1,1,0,2
+2026-11-13,MSFT,Microsoft Corporation,posts,wallstreetbets,0,7,4,11
+2026-11-13,MSFT,Microsoft Corporation,posts,stocks,0,0,3,3
+2026-11-13,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-13,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-13,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-13,NVDA,NVIDIA Corporation,posts,wallstreetbets,0,73,14,87
+2026-11-13,NVDA,NVIDIA Corporation,posts,stocks,0,3,3,6
+2026-11-13,NVDA,NVIDIA Corporation,posts,investing,0,2,2,4
+2026-11-13,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-13,NVDA,NVIDIA Corporation,comments,investing,0,0,0,0
+2026-11-13,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-13,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-13,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-13,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-13,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-13,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-13,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-13,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-13,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-13,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-13,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-13,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-13,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-13,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-13,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-13,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-13,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-13,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-13,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-13,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-13,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-13,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-13,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-13,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-13,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-13,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-13,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-13,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-13,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-13,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-13,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-13,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-13,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-13,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-13,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-13,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-13,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-13,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,GOOGL,Alphabet Inc.,posts,stocks,0,2,0,2
+2026-11-13,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-13,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-13,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-13,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-13,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-13,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-13,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-13,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-13,BAC,Bank of America Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-13,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-13,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-13,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-13,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-13,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,1,1,0,2
+2026-11-13,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-13,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-13,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-13,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-13,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-13,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-13,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-13,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-13,BA,The Boeing Company,comments,stocks,0,0,1,1
+2026-11-13,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-13,INTC,Intel Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-13,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-13,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-13,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-13,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-13,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-13,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-13,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-13,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-13,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-13,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-13,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-13,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-13,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-13,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-13,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-13,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-13,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-13,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-13,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-13,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-13,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-13,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-13,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-13,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-13,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-13,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-13,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-13,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-13,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-13,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-13,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-13,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-13,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-13,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-13,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-13,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-13,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-13,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-13,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-13,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-13,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-13,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-13,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-13,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-13,BRK-B,Berkshire Hathaway Inc.,posts,investing,0,0,0,0
+2026-11-13,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-13,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-13,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-13,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-13,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-13,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-13,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-13,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-13,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-13,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-13,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-13,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-13,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-13,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-13,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-13,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-13,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-13,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-13,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-13,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-13,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-13,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-13,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-13,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-13,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-13,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-13,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-13,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-13,DIS,The Walt Disney Company,comments,investing,0,0,0,0
+2026-11-14,AAPL,Apple Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,AAPL,Apple Inc.,posts,stocks,0,0,0,0
+2026-11-14,AAPL,Apple Inc.,posts,investing,0,0,0,0
+2026-11-14,AAPL,Apple Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,AAPL,Apple Inc.,comments,stocks,0,0,0,0
+2026-11-14,AAPL,Apple Inc.,comments,investing,1,0,0,1
+2026-11-14,MSFT,Microsoft Corporation,posts,wallstreetbets,0,1,1,2
+2026-11-14,MSFT,Microsoft Corporation,posts,stocks,0,0,0,0
+2026-11-14,MSFT,Microsoft Corporation,posts,investing,0,0,0,0
+2026-11-14,MSFT,Microsoft Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,MSFT,Microsoft Corporation,comments,stocks,0,0,0,0
+2026-11-14,MSFT,Microsoft Corporation,comments,investing,0,0,0,0
+2026-11-14,NVDA,NVIDIA Corporation,posts,wallstreetbets,3,27,5,35
+2026-11-14,NVDA,NVIDIA Corporation,posts,stocks,0,5,2,7
+2026-11-14,NVDA,NVIDIA Corporation,posts,investing,0,0,1,1
+2026-11-14,NVDA,NVIDIA Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,NVDA,NVIDIA Corporation,comments,stocks,0,0,0,0
+2026-11-14,NVDA,NVIDIA Corporation,comments,investing,1,0,1,2
+2026-11-14,JPM,JPMorgan Chase & Co.,posts,wallstreetbets,0,0,0,0
+2026-11-14,JPM,JPMorgan Chase & Co.,posts,stocks,0,0,0,0
+2026-11-14,JPM,JPMorgan Chase & Co.,posts,investing,0,0,0,0
+2026-11-14,JPM,JPMorgan Chase & Co.,comments,wallstreetbets,0,0,0,0
+2026-11-14,JPM,JPMorgan Chase & Co.,comments,stocks,0,0,0,0
+2026-11-14,JPM,JPMorgan Chase & Co.,comments,investing,0,0,0,0
+2026-11-14,AMZN,"Amazon.com, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,AMZN,"Amazon.com, Inc.",posts,stocks,0,0,0,0
+2026-11-14,AMZN,"Amazon.com, Inc.",posts,investing,0,0,0,0
+2026-11-14,AMZN,"Amazon.com, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,AMZN,"Amazon.com, Inc.",comments,stocks,0,0,0,0
+2026-11-14,AMZN,"Amazon.com, Inc.",comments,investing,0,0,0,0
+2026-11-14,XOM,Exxon Mobil Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-14,XOM,Exxon Mobil Corporation,posts,stocks,0,0,0,0
+2026-11-14,XOM,Exxon Mobil Corporation,posts,investing,0,0,0,0
+2026-11-14,XOM,Exxon Mobil Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,XOM,Exxon Mobil Corporation,comments,stocks,0,0,0,0
+2026-11-14,XOM,Exxon Mobil Corporation,comments,investing,0,0,0,0
+2026-11-14,JNJ,Johnson & Johnson,posts,wallstreetbets,0,0,0,0
+2026-11-14,JNJ,Johnson & Johnson,posts,stocks,0,0,0,0
+2026-11-14,JNJ,Johnson & Johnson,posts,investing,0,0,0,0
+2026-11-14,JNJ,Johnson & Johnson,comments,wallstreetbets,0,0,0,0
+2026-11-14,JNJ,Johnson & Johnson,comments,stocks,0,0,0,0
+2026-11-14,JNJ,Johnson & Johnson,comments,investing,0,0,0,0
+2026-11-14,TSLA,"Tesla, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,TSLA,"Tesla, Inc.",posts,stocks,0,0,0,0
+2026-11-14,TSLA,"Tesla, Inc.",posts,investing,0,0,0,0
+2026-11-14,TSLA,"Tesla, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,TSLA,"Tesla, Inc.",comments,stocks,0,0,0,0
+2026-11-14,TSLA,"Tesla, Inc.",comments,investing,0,0,0,0
+2026-11-14,META,"Meta Platforms, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,META,"Meta Platforms, Inc.",posts,stocks,0,0,0,0
+2026-11-14,META,"Meta Platforms, Inc.",posts,investing,0,0,0,0
+2026-11-14,META,"Meta Platforms, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,META,"Meta Platforms, Inc.",comments,stocks,0,0,0,0
+2026-11-14,META,"Meta Platforms, Inc.",comments,investing,0,0,0,0
+2026-11-14,NFLX,"Netflix, Inc.",posts,wallstreetbets,0,1,0,1
+2026-11-14,NFLX,"Netflix, Inc.",posts,stocks,0,0,0,0
+2026-11-14,NFLX,"Netflix, Inc.",posts,investing,0,0,0,0
+2026-11-14,NFLX,"Netflix, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,NFLX,"Netflix, Inc.",comments,stocks,0,0,0,0
+2026-11-14,NFLX,"Netflix, Inc.",comments,investing,0,0,0,0
+2026-11-14,GOOGL,Alphabet Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,GOOGL,Alphabet Inc.,posts,stocks,0,1,0,1
+2026-11-14,GOOGL,Alphabet Inc.,posts,investing,0,0,0,0
+2026-11-14,GOOGL,Alphabet Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,GOOGL,Alphabet Inc.,comments,stocks,0,0,0,0
+2026-11-14,GOOGL,Alphabet Inc.,comments,investing,0,0,0,0
+2026-11-14,MU,"Micron Technology, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,MU,"Micron Technology, Inc.",posts,stocks,0,0,0,0
+2026-11-14,MU,"Micron Technology, Inc.",posts,investing,0,0,0,0
+2026-11-14,MU,"Micron Technology, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,MU,"Micron Technology, Inc.",comments,stocks,0,0,0,0
+2026-11-14,MU,"Micron Technology, Inc.",comments,investing,0,0,0,0
+2026-11-14,BAC,Bank of America Corporation,posts,wallstreetbets,1,0,0,1
+2026-11-14,BAC,Bank of America Corporation,posts,stocks,0,0,0,0
+2026-11-14,BAC,Bank of America Corporation,posts,investing,0,0,0,0
+2026-11-14,BAC,Bank of America Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,BAC,Bank of America Corporation,comments,stocks,0,0,0,0
+2026-11-14,BAC,Bank of America Corporation,comments,investing,0,0,0,0
+2026-11-14,AMD,"Advanced Micro Devices, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,AMD,"Advanced Micro Devices, Inc.",posts,stocks,0,0,0,0
+2026-11-14,AMD,"Advanced Micro Devices, Inc.",posts,investing,0,0,0,0
+2026-11-14,AMD,"Advanced Micro Devices, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,AMD,"Advanced Micro Devices, Inc.",comments,stocks,0,0,0,0
+2026-11-14,AMD,"Advanced Micro Devices, Inc.",comments,investing,0,0,0,0
+2026-11-14,BA,The Boeing Company,posts,wallstreetbets,0,0,0,0
+2026-11-14,BA,The Boeing Company,posts,stocks,0,0,0,0
+2026-11-14,BA,The Boeing Company,posts,investing,0,0,0,0
+2026-11-14,BA,The Boeing Company,comments,wallstreetbets,0,0,0,0
+2026-11-14,BA,The Boeing Company,comments,stocks,0,0,0,0
+2026-11-14,BA,The Boeing Company,comments,investing,0,0,0,0
+2026-11-14,INTC,Intel Corporation,posts,wallstreetbets,0,1,0,1
+2026-11-14,INTC,Intel Corporation,posts,stocks,0,0,0,0
+2026-11-14,INTC,Intel Corporation,posts,investing,0,0,0,0
+2026-11-14,INTC,Intel Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,INTC,Intel Corporation,comments,stocks,0,0,0,0
+2026-11-14,INTC,Intel Corporation,comments,investing,0,0,0,0
+2026-11-14,C,Citigroup Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,C,Citigroup Inc.,posts,stocks,0,0,0,0
+2026-11-14,C,Citigroup Inc.,posts,investing,0,0,0,0
+2026-11-14,C,Citigroup Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,C,Citigroup Inc.,comments,stocks,0,0,0,0
+2026-11-14,C,Citigroup Inc.,comments,investing,0,0,0,0
+2026-11-14,T,AT&T Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,T,AT&T Inc.,posts,stocks,0,0,0,0
+2026-11-14,T,AT&T Inc.,posts,investing,0,0,0,0
+2026-11-14,T,AT&T Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,T,AT&T Inc.,comments,stocks,0,0,0,0
+2026-11-14,T,AT&T Inc.,comments,investing,0,0,0,0
+2026-11-14,WFC,Wells Fargo & Company,posts,wallstreetbets,0,0,0,0
+2026-11-14,WFC,Wells Fargo & Company,posts,stocks,0,0,0,0
+2026-11-14,WFC,Wells Fargo & Company,posts,investing,0,0,0,0
+2026-11-14,WFC,Wells Fargo & Company,comments,wallstreetbets,0,0,0,0
+2026-11-14,WFC,Wells Fargo & Company,comments,stocks,0,0,0,0
+2026-11-14,WFC,Wells Fargo & Company,comments,investing,0,0,0,0
+2026-11-14,V,Visa Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,V,Visa Inc.,posts,stocks,0,0,0,0
+2026-11-14,V,Visa Inc.,posts,investing,0,0,0,0
+2026-11-14,V,Visa Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,V,Visa Inc.,comments,stocks,0,0,0,0
+2026-11-14,V,Visa Inc.,comments,investing,0,0,0,0
+2026-11-14,GE,GE Aerospace,posts,wallstreetbets,0,0,0,0
+2026-11-14,GE,GE Aerospace,posts,stocks,0,0,0,0
+2026-11-14,GE,GE Aerospace,posts,investing,0,0,0,0
+2026-11-14,GE,GE Aerospace,comments,wallstreetbets,0,0,0,0
+2026-11-14,GE,GE Aerospace,comments,stocks,0,0,0,0
+2026-11-14,GE,GE Aerospace,comments,investing,0,0,0,0
+2026-11-14,CSCO,"Cisco Systems, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,CSCO,"Cisco Systems, Inc.",posts,stocks,0,0,0,0
+2026-11-14,CSCO,"Cisco Systems, Inc.",posts,investing,0,0,0,0
+2026-11-14,CSCO,"Cisco Systems, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,CSCO,"Cisco Systems, Inc.",comments,stocks,0,0,0,0
+2026-11-14,CSCO,"Cisco Systems, Inc.",comments,investing,0,0,0,0
+2026-11-14,AVGO,Broadcom Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,AVGO,Broadcom Inc.,posts,stocks,0,0,0,0
+2026-11-14,AVGO,Broadcom Inc.,posts,investing,0,0,0,0
+2026-11-14,AVGO,Broadcom Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,AVGO,Broadcom Inc.,comments,stocks,0,0,0,0
+2026-11-14,AVGO,Broadcom Inc.,comments,investing,0,0,0,0
+2026-11-14,HD,"The Home Depot, Inc.",posts,wallstreetbets,0,0,0,0
+2026-11-14,HD,"The Home Depot, Inc.",posts,stocks,0,0,0,0
+2026-11-14,HD,"The Home Depot, Inc.",posts,investing,0,0,0,0
+2026-11-14,HD,"The Home Depot, Inc.",comments,wallstreetbets,0,0,0,0
+2026-11-14,HD,"The Home Depot, Inc.",comments,stocks,0,0,0,0
+2026-11-14,HD,"The Home Depot, Inc.",comments,investing,0,0,0,0
+2026-11-14,BRK-B,Berkshire Hathaway Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,BRK-B,Berkshire Hathaway Inc.,posts,stocks,0,0,0,0
+2026-11-14,BRK-B,Berkshire Hathaway Inc.,posts,investing,2,1,0,3
+2026-11-14,BRK-B,Berkshire Hathaway Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,BRK-B,Berkshire Hathaway Inc.,comments,stocks,0,0,0,0
+2026-11-14,BRK-B,Berkshire Hathaway Inc.,comments,investing,0,0,0,0
+2026-11-14,PFE,Pfizer Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,PFE,Pfizer Inc.,posts,stocks,0,0,0,0
+2026-11-14,PFE,Pfizer Inc.,posts,investing,0,0,0,0
+2026-11-14,PFE,Pfizer Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,PFE,Pfizer Inc.,comments,stocks,0,0,0,0
+2026-11-14,PFE,Pfizer Inc.,comments,investing,0,0,0,0
+2026-11-14,CMCSA,Comcast Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-14,CMCSA,Comcast Corporation,posts,stocks,0,0,0,0
+2026-11-14,CMCSA,Comcast Corporation,posts,investing,0,0,0,0
+2026-11-14,CMCSA,Comcast Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,CMCSA,Comcast Corporation,comments,stocks,0,0,0,0
+2026-11-14,CMCSA,Comcast Corporation,comments,investing,0,0,0,0
+2026-11-14,ORCL,Oracle Corporation,posts,wallstreetbets,0,0,0,0
+2026-11-14,ORCL,Oracle Corporation,posts,stocks,0,0,0,0
+2026-11-14,ORCL,Oracle Corporation,posts,investing,0,0,0,0
+2026-11-14,ORCL,Oracle Corporation,comments,wallstreetbets,0,0,0,0
+2026-11-14,ORCL,Oracle Corporation,comments,stocks,0,0,0,0
+2026-11-14,ORCL,Oracle Corporation,comments,investing,0,0,0,0
+2026-11-14,WMT,Walmart Inc.,posts,wallstreetbets,0,0,0,0
+2026-11-14,WMT,Walmart Inc.,posts,stocks,0,0,0,0
+2026-11-14,WMT,Walmart Inc.,posts,investing,0,0,0,0
+2026-11-14,WMT,Walmart Inc.,comments,wallstreetbets,0,0,0,0
+2026-11-14,WMT,Walmart Inc.,comments,stocks,0,0,0,0
+2026-11-14,WMT,Walmart Inc.,comments,investing,0,0,0,0
+2026-11-14,DIS,The Walt Disney Company,posts,wallstreetbets,0,0,0,0
+2026-11-14,DIS,The Walt Disney Company,posts,stocks,0,0,0,0
+2026-11-14,DIS,The Walt Disney Company,posts,investing,0,0,0,0
+2026-11-14,DIS,The Walt Disney Company,comments,wallstreetbets,0,0,0,0
+2026-11-14,DIS,The Walt Disney Company,comments,stocks,0,0,0,0
+2026-11-14,DIS,The Walt Disney Company,comments,investing,0,0,0,0

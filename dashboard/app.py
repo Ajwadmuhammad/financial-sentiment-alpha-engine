@@ -22,7 +22,7 @@ st.set_page_config(page_title="Sentiment Alpha · Research", page_icon=":materia
 
 import data  # noqa: E402
 import ui  # noqa: E402
-from views import backtest, market, overview, reports, sentiment, signals, sources  # noqa: E402
+from views import backtest, discussion, market, overview, reports, sentiment, signals, sources  # noqa: E402
 
 ui.setup()
 data.invalidate_if_changed()  # pick up a new daily update without restarting the server
@@ -51,6 +51,7 @@ PAGES = {
         st.Page(safe(sentiment.render), title="News & sentiment", icon=":material/article:", url_path="sentiment"),
         st.Page(safe(market.render), title="Prices", icon=":material/candlestick_chart:", url_path="market"),
         st.Page(safe(sources.render), title="Data coverage", icon=":material/database:", url_path="sources"),
+        st.Page(safe(discussion.render), title="Reddit discussion", icon=":material/forum:", url_path="discussion"),
     ],
     "Documents": [
         st.Page(safe(reports.render), title="Reports", icon=":material/description:", url_path="reports"),
